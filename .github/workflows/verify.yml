@@ -26,8 +26,7 @@ jobs:
         run: pip install numpy
       - name: Run 12 core pure-NumPy proofs (E.1-E.12)
         run: python3 verify_appendix_e.py
-      - name: Run 4 extended pure-NumPy proofs (E.13-E.16: EM, Chentsov, Ershov, Stratonovich HMM)
+      - name: "Run 4 extended pure-NumPy proofs (E.13-E.16 EM, Chentsov, Ershov, Stratonovich HMM)"
         run: python3 scripts/verify_em_chentsov_ershov.py
       - name: Validate JSON and CSV datasets
-        run: |
-          python3 -c "import json, csv; assert len(json.load(open('audits.json'))['audits']) >= 12; assert len(json.load(open('data/soviet_share_40_pillars.json'))['pillars']) == 40; assert len(json.load(open('data/declassified_us_intel_dossiers_2026.json'))['dossiers']) >= 80; assert len(list(csv.DictReader(open('data/soviet_share_40_pillars.csv')))) == 40; print('All datasets validated!')"
+        run: python3 -c "import json, csv; assert len(json.load(open('audits.json'))['audits']) >= 12; assert len(json.load(open('data/soviet_share_40_pillars.json'))['pillars']) == 40; assert len(json.load(open('data/declassified_us_intel_dossiers_2026.json'))['dossiers']) >= 80; assert len(list(csv.DictReader(open('data/soviet_share_40_pillars.csv')))) == 40; print('All datasets validated')"
