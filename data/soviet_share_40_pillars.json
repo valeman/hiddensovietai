@@ -1,0 +1,545 @@
+{
+  "summary": {
+    "math_foundations_32": {
+      "n": 32,
+      "strict": 50.8,
+      "mean": 63.3,
+      "generous": 72.7,
+      "ci95": [
+        49.2,
+        76.6
+      ],
+      "primary_1_0": 14,
+      "shared_or_primary": 24
+    },
+    "equal_weighted_40": {
+      "n": 40,
+      "strict": 40.6,
+      "mean": 50.6,
+      "generous": 59.4,
+      "ci95": [
+        37.5,
+        64.4
+      ],
+      "primary_1_0": 14,
+      "shared_or_primary": 24
+    },
+    "compute_weighted_50_50": {
+      "strict": 25.4,
+      "mean": 31.6,
+      "generous": 39.5,
+      "ci95": [
+        25.0,
+        38.3
+      ]
+    },
+    "western_textbook_citation_credit_pct": [
+      0.0,
+      5.0
+    ]
+  },
+  "layers": {
+    "Prob & Theory": {
+      "n": 8,
+      "strict": 40.6,
+      "mean": 53.1,
+      "generous": 59.4,
+      "ci95": [
+        21.9,
+        81.2
+      ],
+      "primary_1_0": 3,
+      "shared_or_primary": 5
+    },
+    "Opt & Control": {
+      "n": 8,
+      "strict": 68.8,
+      "mean": 84.4,
+      "generous": 90.6,
+      "ci95": [
+        68.8,
+        96.9
+      ],
+      "primary_1_0": 5,
+      "shared_or_primary": 8
+    },
+    "Neural & Kernels": {
+      "n": 8,
+      "strict": 53.1,
+      "mean": 65.6,
+      "generous": 78.1,
+      "ci95": [
+        40.6,
+        87.5
+      ],
+      "primary_1_0": 3,
+      "shared_or_primary": 7
+    },
+    "Graphs & Unsup": {
+      "n": 8,
+      "strict": 40.6,
+      "mean": 50.0,
+      "generous": 62.5,
+      "ci95": [
+        21.9,
+        78.1
+      ],
+      "primary_1_0": 3,
+      "shared_or_primary": 4
+    },
+    "Modern AI Stack": {
+      "n": 8,
+      "strict": 0.0,
+      "mean": 0.0,
+      "generous": 6.2,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "primary_1_0": 0,
+      "shared_or_primary": 0
+    }
+  },
+  "pillars": [
+    {
+      "id": 1,
+      "layer": "Prob & Theory",
+      "name": "Axiomatic Probability Theory",
+      "soviet": "A. N. Kolmogorov (Grundbegriffe, 1933)",
+      "west": "Modern measure theory (Lebesgue, Borel)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/why-i-built-this"
+    },
+    {
+      "id": 2,
+      "layer": "Prob & Theory",
+      "name": "Statistical Learning Theory & VC Dimension",
+      "soviet": "V. N. Vapnik & A. Ya. Chervonenkis (DAN SSSR 1968; TVP 1971)",
+      "west": "PAC learning (Valiant 1984); Rademacher complexity",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/chapter-2"
+    },
+    {
+      "id": 3,
+      "layer": "Prob & Theory",
+      "name": "Conformal Prediction (Distribution-Free UQ)",
+      "soviet": "V. Vovk & A. Gammerman (Moscow Kolmogorov lineage, 1999-2005)",
+      "west": "Co-developed with G. Shafer (US); split conformal (Lei et al.)",
+      "strict": 0.5,
+      "central": 0.75,
+      "generous": 1.0,
+      "url": "/why-i-built-this"
+    },
+    {
+      "id": 4,
+      "layer": "Prob & Theory",
+      "name": "Markov Random Fields & Gibbs Measures",
+      "soviet": "R. L. Dobrushin (TVP 1968; Funct. Anal. Appl. 1968)",
+      "west": "Spitzer (1971); Hammersley-Clifford (1971)",
+      "strict": 0.5,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/chapter-1"
+    },
+    {
+      "id": 5,
+      "layer": "Prob & Theory",
+      "name": "Information Theory, Continuous MI & Complexity",
+      "soviet": "Kolmogorov (1956, 1965); Gel'fand-Yaglom (1957); Pinsker (1960); Stratonovich (1965)",
+      "west": "C. Shannon (1948); R. Solomonoff (1960/64); Chaitin (1966)",
+      "strict": 0.25,
+      "central": 0.5,
+      "generous": 0.75,
+      "url": "/who-invented-information-bottleneck"
+    },
+    {
+      "id": 6,
+      "layer": "Prob & Theory",
+      "name": "Computability & Universal Computation",
+      "soviet": "A. A. Markov Jr. (Markov algorithms, 1951)",
+      "west": "A. Turing (1936 UK); A. Church (1936 US); J. von Neumann (1945)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 7,
+      "layer": "Prob & Theory",
+      "name": "Bayesian Networks & Causal Inference",
+      "soviet": "Limited Soviet graphical-causal formalization",
+      "west": "T. Bayes (1763); J. Pearl (1982-88); Lauritzen & Spiegelhalter",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 8,
+      "layer": "Prob & Theory",
+      "name": "Monte Carlo, MCMC & Variational Inference",
+      "soviet": "I. M. Sobol (quasi-Monte Carlo, 1967)",
+      "west": "Ulam & von Neumann (1946); Metropolis (1953); Hastings (1970); Jordan (1999)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 9,
+      "layer": "Opt & Control",
+      "name": "Linear Programming & Optimal Transport",
+      "soviet": "L. V. Kantorovich (1939, 1942; Nobel 1975); L. N. Vaserstein (1969)",
+      "west": "G. Dantzig (Simplex method, 1947); Hitchcock (1941)",
+      "strict": 0.75,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/who-invented-diffusion-models"
+    },
+    {
+      "id": 10,
+      "layer": "Opt & Control",
+      "name": "Momentum & Accelerated First-Order Optimization",
+      "soviet": "B. T. Polyak (Heavy-Ball 1964); Yu. Nesterov (AGD 1983); Nemirovski-Yudin (1979); Shor (1962)",
+      "west": "Cauchy (1847 GD); Kingma-Ba (Adam 2014)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/chapter-4"
+    },
+    {
+      "id": 11,
+      "layer": "Opt & Control",
+      "name": "Regularization (L2 Tikhonov & L1/Constraint Ivanov)",
+      "soviet": "A. N. Tikhonov (1963); V. K. Ivanov (Quasi-Solutions 1962)",
+      "west": "Hoerl & Kennard (Ridge 1970); R. Tibshirani (LASSO 1996)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/who-invented-information-bottleneck"
+    },
+    {
+      "id": 12,
+      "layer": "Opt & Control",
+      "name": "Nonlinear Optimal Filtering & Diffusion SDEs",
+      "soviet": "R. L. Stratonovich (1959/60); I. V. Girsanov (1960); A. V. Skorokhod (1956); Kolmogorov (1941)",
+      "west": "K. Ito (1944 Japan); N. Wiener (1949); R. Kalman (1960 linear)",
+      "strict": 0.75,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/who-invented-kalman-filter"
+    },
+    {
+      "id": 13,
+      "layer": "Opt & Control",
+      "name": "Optimal Control Maximum Principle",
+      "soviet": "L. S. Pontryagin, Boltyansky, Gamkrelidze & Mishchenko (1956/61)",
+      "west": "R. Bellman (Dynamic Programming, 1957)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/chapter-4"
+    },
+    {
+      "id": 14,
+      "layer": "Opt & Control",
+      "name": "Bayesian Optimization (Expected Improvement)",
+      "soviet": "J. Mockus (Vilnius, GP-EI & coined 'Bayesian Optimization', 1974/78)",
+      "west": "H. Kushner (1964 PI); Jones-Schonlau-Welch (EGO 1998)",
+      "strict": 0.5,
+      "central": 0.75,
+      "generous": 1.0,
+      "url": "/chapter-3"
+    },
+    {
+      "id": 15,
+      "layer": "Opt & Control",
+      "name": "Reinforcement Learning & Adaptive Control",
+      "soviet": "Pavlov (1927); Feldbaum (1960 Dual Control); Tsetlin (1961); Yakubovich (1968-72)",
+      "west": "Bellman (1957); Watkins (1989 Q-Learning); Sutton & Barto (1988-2018)",
+      "strict": 0.25,
+      "central": 0.5,
+      "generous": 0.75,
+      "url": "/who-invented-reinforcement-learning"
+    },
+    {
+      "id": 16,
+      "layer": "Opt & Control",
+      "name": "Stochastic Approximation & Online Averaging",
+      "soviet": "Ya. Z. Tsypkin (1966/68 unified adaptive ML); Polyak-Ruppert averaging (1990/92)",
+      "west": "H. Robbins & S. Monro (1951); Kiefer & Wolfowitz (1952)",
+      "strict": 0.25,
+      "central": 0.5,
+      "generous": 0.5,
+      "url": "/chapter-9"
+    },
+    {
+      "id": 17,
+      "layer": "Neural & Kernels",
+      "name": "Kernel Trick (Dual Potential Functions)",
+      "soviet": "Bashkirov-Braverman-Muchnik (May 1964); Aizerman-Braverman-Rozonoer (AiT June 1964)",
+      "west": "Aronszajn (1950 RKHS theory); Boser-Guyon-Vapnik (1992)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/who-invented-kernel-trick"
+    },
+    {
+      "id": 18,
+      "layer": "Neural & Kernels",
+      "name": "First Multilayer Deep Neural Network (Deep GMDH)",
+      "soviet": "A. G. Ivakhnenko & V. G. Lapa (Kiev, 1965-71; 8-layer polynomial nets)",
+      "west": "Modern deep MLPs & CNNs (1980s-2012)",
+      "strict": 0.5,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/who-invented-deep-learning"
+    },
+    {
+      "id": 19,
+      "layer": "Neural & Kernels",
+      "name": "Balanced Ternary / 1.58-Bit Arithmetic (Setun)",
+      "soviet": "N. P. Brusentsov (Setun {-1,0,+1}, MSU 1958; 50 machines built)",
+      "west": "Microsoft BitNet b1.58 ternary LLMs (2024)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/setun-vs-bitnet"
+    },
+    {
+      "id": 20,
+      "layer": "Neural & Kernels",
+      "name": "Support Vector Machines (Max-Margin + Kernels)",
+      "soviet": "Vapnik-Chervonenkis Generalized Portrait (1963/64) + Aizerman Kernel Trick (1964)",
+      "west": "Bell Labs synthesis: Boser-Guyon-Vapnik (1992), Cortes-Vapnik (1995)",
+      "strict": 0.5,
+      "central": 0.75,
+      "generous": 1.0,
+      "url": "/who-invented-kernel-trick"
+    },
+    {
+      "id": 21,
+      "layer": "Neural & Kernels",
+      "name": "Universal Function Approximation (Superposition)",
+      "soviet": "A. N. Kolmogorov (1957) & V. I. Arnold (1957); modern KANs (2024)",
+      "west": "G. Cybenko (1989); Hornik-Stinchcombe-White (1989)",
+      "strict": 0.5,
+      "central": 0.5,
+      "generous": 1.0,
+      "url": "/chapter-11"
+    },
+    {
+      "id": 22,
+      "layer": "Neural & Kernels",
+      "name": "Automatic Differentiation & Backpropagation",
+      "soviet": "Beda et al. (Moscow BESM 1959, JPRS 2696 June 1960); Galushkin (1974 368-pp. monograph)",
+      "west": "Wengert (1964); Linnainmaa (1970); Werbos (1974); Rumelhart-Hinton-Williams (1986)",
+      "strict": 0.25,
+      "central": 0.5,
+      "generous": 0.75,
+      "url": "/who-invented-backpropagation"
+    },
+    {
+      "id": 23,
+      "layer": "Neural & Kernels",
+      "name": "Gaussian Kernel Regression / Softmax Attention Formula",
+      "soviet": "E. A. Nadaraya (Tbilisi, TVP 1964, same-year SIAM English)",
+      "west": "G. S. Watson (Sankhya 1964, independent same year); Bahdanau (2014)",
+      "strict": 0.5,
+      "central": 0.5,
+      "generous": 0.5,
+      "url": "/nadaraya-transformer-math"
+    },
+    {
+      "id": 24,
+      "layer": "Neural & Kernels",
+      "name": "Single Artificial Neuron & Classic Perceptron",
+      "soviet": "Ivakhnenko 1962 Alpha perceptron (94.83% MNIST)",
+      "west": "McCulloch & Pitts (1943); D. Hebb (1949); F. Rosenblatt (1957)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/chapter-1"
+    },
+    {
+      "id": 25,
+      "layer": "Graphs & Unsup",
+      "name": "Graph Isomorphism & GNN Expressivity (1-WL)",
+      "soviet": "B. Yu. Weisfeiler & A. A. Leman (1968, Moscow color refinement)",
+      "west": "Modern MPNNs/GIN (Xu et al. 2019; Morris et al. 2019)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/who-invented-graph-neural-networks"
+    },
+    {
+      "id": 26,
+      "layer": "Graphs & Unsup",
+      "name": "Dynamic Time Warping (DTW) Sequence Alignment",
+      "soviet": "T. K. Vintsyuk (Kibernetika 1968, Kiev speech DP)",
+      "west": "H. Sakoe & S. Chiba (1971 Japan)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/chapter-7"
+    },
+    {
+      "id": 27,
+      "layer": "Graphs & Unsup",
+      "name": "Online / Stochastic PCA",
+      "soviet": "T. P. Krasulina (ZhVMiMF 1969; AiT 1970, 12 yrs pre-Oja)",
+      "west": "K. Pearson (1901 batch PCA); E. Oja (1982 Finland)",
+      "strict": 1.0,
+      "central": 1.0,
+      "generous": 1.0,
+      "url": "/chapter-2"
+    },
+    {
+      "id": 28,
+      "layer": "Graphs & Unsup",
+      "name": "k-Means, Competitive Learning & Unsupervised EM",
+      "soviet": "Ivakhnenko-Lapa (1963/65; JPRS 37,803 1966); M. I. Schlesinger (1965/68 EM)",
+      "west": "Steinhaus (1956 Poland); Lloyd (1957); MacQueen (1967); Dempster-Laird-Rubin (1977)",
+      "strict": 0.25,
+      "central": 0.5,
+      "generous": 0.75,
+      "url": "/who-invented-k-means"
+    },
+    {
+      "id": 29,
+      "layer": "Graphs & Unsup",
+      "name": "Symbolic AI & Automated Theorem Proving",
+      "soviet": "Shanin & Maslov (Inverse Method 1964); Glushkov (Kiev Analitik)",
+      "west": "Newell & Simon (1956); J. McCarthy (Lisp 1958); J. A. Robinson (1965 Resolution)",
+      "strict": 0.0,
+      "central": 0.25,
+      "generous": 0.5,
+      "url": "/chapter-5"
+    },
+    {
+      "id": 30,
+      "layer": "Graphs & Unsup",
+      "name": "Ensemble Classifier Combination",
+      "soviet": "Yu. I. Zhuravlev (1977 algebraic ensembles, Moscow)",
+      "west": "Breiman (Bagging 1996, RF 2001); Freund-Schapire (AdaBoost 1997); Friedman (GBDT 2001)",
+      "strict": 0.0,
+      "central": 0.25,
+      "generous": 0.5,
+      "url": "/chapter-3"
+    },
+    {
+      "id": 31,
+      "layer": "Graphs & Unsup",
+      "name": "Decision Trees & Gradient Boosted Trees",
+      "soviet": "Post-Soviet Yandex CatBoost (2017, oblivious trees)",
+      "west": "Morgan-Sonquist (1963); Quinlan (ID3/C4.5); Breiman et al. (CART 1984); Friedman (2001)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/chapter-10"
+    },
+    {
+      "id": 32,
+      "layer": "Graphs & Unsup",
+      "name": "Heuristic Search, A*, Alpha-Beta & MCTS",
+      "soviet": "Adelson-Velsky & Arlazarov (Kaissa 1974 World Chess Champion)",
+      "west": "Hart-Nilsson-Raphael (A* 1968); Knuth-Moore (Alpha-Beta); Coulom (MCTS 2006)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.25,
+      "url": "/chapter-3"
+    },
+    {
+      "id": 33,
+      "layer": "Modern AI Stack",
+      "name": "Convolutional Neural Networks (CNNs)",
+      "soviet": "None (visual pattern work via Bongard/Kovalevsky)",
+      "west": "K. Fukushima (Neocognitron 1979 Japan); Y. LeCun (LeNet 1989); Krizhevsky et al. (2012)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 34,
+      "layer": "Modern AI Stack",
+      "name": "RNNs, Hopfield Nets, Boltzmann Machines & LSTM",
+      "soviet": "None (differential dynamic nets in control)",
+      "west": "Amari (1972); Hopfield (1982); Hinton-Sejnowski (1985); Hochreiter-Schmidhuber (1997)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 35,
+      "layer": "Modern AI Stack",
+      "name": "Residual Connections & Deep Normalization",
+      "soviet": "None",
+      "west": "He et al. (ResNet 2015); Ioffe-Szegedy (BatchNorm 2015); Ba-Kiros-Hinton (LayerNorm 2016)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 36,
+      "layer": "Modern AI Stack",
+      "name": "Deep Generative Models (VAEs, GANs, Neural Diffusion)",
+      "soviet": "SDE/OT math foundations counted in Rows 9 & 12",
+      "west": "Kingma-Welling (VAE 2013); Goodfellow et al. (GAN 2014); Ho/Song/Lipman (2020-23)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.25,
+      "url": "/who-invented-diffusion-models"
+    },
+    {
+      "id": 37,
+      "layer": "Modern AI Stack",
+      "name": "Large-Scale Pretrained Architectures (BERT, GPT, MoE)",
+      "soviet": "Kernel attention math counted separately in Row 23",
+      "west": "Modern multi-layer pretrained LLM engineering (2017-2026, Western & global labs)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.25,
+      "url": "/nadaraya-transformer-math"
+    },
+    {
+      "id": 38,
+      "layer": "Modern AI Stack",
+      "name": "Neural Embeddings & Subword Tokenization",
+      "soviet": "None",
+      "west": "Bengio (2003); Mikolov (Word2Vec 2013); Sennrich (BPE 2016); Kudo (SentencePiece)",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 39,
+      "layer": "Modern AI Stack",
+      "name": "LLM Scaling Laws, RLHF/DPO, LoRA & FlashAttention",
+      "soviet": "None",
+      "west": "Kaplan/Hoffmann scaling laws; Christiano/Ouyang RLHF; Hu LoRA; Dao FlashAttention",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/book"
+    },
+    {
+      "id": 40,
+      "layer": "Modern AI Stack",
+      "name": "AI Compute Hardware & Software Frameworks",
+      "soviet": "USSR had ~1% of US compute (CIA SWM 86-20051: 1-10 Cray-1s)",
+      "west": "NVIDIA GPUs/CUDA; Google TPUs; Meta PyTorch; TensorFlow; JAX; Megatron/DeepSpeed",
+      "strict": 0.0,
+      "central": 0.0,
+      "generous": 0.0,
+      "url": "/what-did-the-west-know"
+    }
+  ]
+}

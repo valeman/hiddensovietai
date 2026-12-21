@@ -1,0 +1,3675 @@
+{
+  "audit_date": "2026-12-14",
+  "pioneer_count": 48,
+  "comparators": [
+    "Schmidhuber",
+    "Werbos",
+    "Fukushima",
+    "Linnainmaa"
+  ],
+  "lecun": {
+    "author_display_name": "Yann LeCun",
+    "openalex_id": "https://openalex.org/A5001226970",
+    "openalex_works_count": 524,
+    "fetched_works": 519,
+    "cited_by_count": 378179,
+    "unique_referenced_works": 8198,
+    "resolved_referenced_works": 8016,
+    "resolution_rate_pct": 97.78,
+    "pioneer_hits": {
+      "Kolmogorov": {
+        "citing_works_count": 1,
+        "unique_refs_matched": 1,
+        "matched_author_names": [
+          "A. Kolmogorov"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W3131845830",
+            "ref_year": 1933,
+            "ref_title": "Sulla determinazione empirica di una legge di distribuzione",
+            "matched_author": "A. Kolmogorov",
+            "all_authors": [
+              "A. Kolmogorov"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2025,
+            "title": "LeJEPA: Provable and Scalable Self-Supervised Learning Without the Heuristics",
+            "cited_by": 525
+          }
+        ]
+      },
+      "Ivakhnenko": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Galushkin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Vapnik": {
+        "citing_works_count": 34,
+        "unique_refs_matched": 22,
+        "matched_author_names": [
+          "Vladimir N. Vapnik"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W4238284510",
+            "ref_year": 1971,
+            "ref_title": "On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik",
+              "Alexey Ya. Chervonenkis"
+            ],
+            "cited_by_count_in_corpus": 7
+          },
+          {
+            "ref_id": "https://openalex.org/W5594912",
+            "ref_year": 1982,
+            "ref_title": "Estimation of Dependences Based on Empirical Data: Springer Series in Statistics (Springer Series in Statistics)",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W4242701883",
+            "ref_year": 1989,
+            "ref_title": "Inductive Principles of the Search for Empirical Dependences (Methods Based on Weak Convergence of Probability Measures)",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2155195660",
+            "ref_year": 1991,
+            "ref_title": "Principles of Risk Minimization for Learning Theory",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2087347434",
+            "ref_year": 1992,
+            "ref_title": "A training algorithm for optimal margin classifiers",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Bernhard E. Boser",
+              "Isabelle Guyon",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 7
+          },
+          {
+            "ref_id": "https://openalex.org/W2056763477",
+            "ref_year": 1992,
+            "ref_title": "Local Learning Algorithms",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "L\u00e9on Bottou",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 6
+          },
+          {
+            "ref_id": "https://openalex.org/W2134429390",
+            "ref_year": 1993,
+            "ref_title": "Learning Curves: Asymptotic Values and Rate of Convergence",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Corinna Cortes",
+              "L. D. Jackel",
+              "Sara A. Solla",
+              "Vladimir N. Vapnik",
+              "John S. Denker"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1998255116",
+            "ref_year": 1994,
+            "ref_title": "Measuring the VC-Dimension of a Learning Machine",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik",
+              "Esther Levin",
+              "Yann LeCun"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1667072054",
+            "ref_year": 1995,
+            "ref_title": "Comparison of learning algorithms for handwritten digit recognition",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Yann LeCun",
+              "L. D. Jackel",
+              "L\u00e9on Bottou",
+              "A. Brunot",
+              "Corinna Cortes",
+              "John S. Denker"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W34239198",
+            "ref_year": 1995,
+            "ref_title": "Learning algorithms for classification: A comparison on handwritten digit recognition",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Yann LeCun",
+              "L. D. Jackel",
+              "L\u00e9on Bottou",
+              "Corinna Cortes",
+              "John S. Denker",
+              "Harris Drucker"
+            ],
+            "cited_by_count_in_corpus": 3
+          },
+          {
+            "ref_id": "https://openalex.org/W4239510810",
+            "ref_year": 1995,
+            "ref_title": "Support-Vector Networks",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Corinna Cortes",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 8
+          },
+          {
+            "ref_id": "https://openalex.org/W2156909104",
+            "ref_year": 1995,
+            "ref_title": "The Nature of Statistical Learning Theory",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 8
+          },
+          {
+            "ref_id": "https://openalex.org/W4312787320",
+            "ref_year": 1998,
+            "ref_title": "Using Support Vector Machines for Time Series Prediction",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Klaus\u2010Robert M\u00fcller",
+              "Alex J. Smola",
+              "Gunnar R\u00e4tsch",
+              "Bernhard Sch\u00f6lkopf",
+              "Jens Kohlmorgen",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2148603752",
+            "ref_year": 1999,
+            "ref_title": "Statistical Learning Theory",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Yuhai Wu",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2126326837",
+            "ref_year": 1999,
+            "ref_title": "Support vector machines for histogram-based image classification",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Olivier Chapelle",
+              "Patrick Haffner",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 2
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 1989,
+            "title": "Optimal Brain Damage",
+            "cited_by": 3987
+          },
+          {
+            "year": 1994,
+            "title": "Boosting and Other Machine Learning Algorithms",
+            "cited_by": 41
+          },
+          {
+            "year": 1994,
+            "title": "Measuring the VC-Dimension of a Learning Machine",
+            "cited_by": 471
+          },
+          {
+            "year": 1995,
+            "title": "Comparison of learning algorithms for handwritten digit recognition",
+            "cited_by": 792
+          },
+          {
+            "year": 1995,
+            "title": "Learning algorithms for classification: A comparison on handwritten digit recognition",
+            "cited_by": 700
+          }
+        ]
+      },
+      "Chervonenkis": {
+        "citing_works_count": 8,
+        "unique_refs_matched": 2,
+        "matched_author_names": [
+          "Alexey Ya. Chervonenkis"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W4238284510",
+            "ref_year": 1971,
+            "ref_title": "On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities",
+            "matched_author": "Alexey Ya. Chervonenkis",
+            "all_authors": [
+              "Vladimir N. Vapnik",
+              "Alexey Ya. Chervonenkis"
+            ],
+            "cited_by_count_in_corpus": 7
+          },
+          {
+            "ref_id": "https://openalex.org/W2029538739",
+            "ref_year": 2015,
+            "ref_title": "On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities",
+            "matched_author": "Alexey Ya. Chervonenkis",
+            "all_authors": [
+              "Vladimir N. Vapnik",
+              "Alexey Ya. Chervonenkis"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 1989,
+            "title": "Optimal Brain Damage",
+            "cited_by": 3987
+          },
+          {
+            "year": 1994,
+            "title": "Measuring the VC-Dimension of a Learning Machine",
+            "cited_by": 471
+          },
+          {
+            "year": 1998,
+            "title": "Transformation Invariance in Pattern Recognition \u2014 Tangent Distance and Tangent Propagation",
+            "cited_by": 388
+          },
+          {
+            "year": 2000,
+            "title": "Transformation invariance in pattern recognition: Tangent distance and propagation",
+            "cited_by": 121
+          },
+          {
+            "year": 2005,
+            "title": "Natural Versus \"universal\" Probability, Complexity, And Entropy",
+            "cited_by": 10
+          }
+        ]
+      },
+      "Aizerman": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Braverman": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Rozonoer": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Tsetlin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Bongard": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Glushkov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kantorovich": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Pontryagin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Polyak": {
+        "citing_works_count": 8,
+        "unique_refs_matched": 2,
+        "matched_author_names": [
+          "Boris T. Polyak"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W1988720110",
+            "ref_year": 1964,
+            "ref_title": "Some methods of speeding up the convergence of iteration methods",
+            "matched_author": "Boris T. Polyak",
+            "all_authors": [
+              "Boris T. Polyak"
+            ],
+            "cited_by_count_in_corpus": 6
+          },
+          {
+            "ref_id": "https://openalex.org/W2086161653",
+            "ref_year": 1992,
+            "ref_title": "Acceleration of Stochastic Approximation by Averaging",
+            "matched_author": "Boris T. Polyak",
+            "all_authors": [
+              "Boris T. Polyak",
+              "Anatoli Juditsky"
+            ],
+            "cited_by_count_in_corpus": 2
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2015,
+            "title": "Character-level Convolutional Networks for Text Classification",
+            "cited_by": 6330
+          },
+          {
+            "year": 2015,
+            "title": "Deep learning with Elastic Averaging SGD",
+            "cited_by": 529
+          },
+          {
+            "year": 2015,
+            "title": "Text Understanding from Scratch",
+            "cited_by": 675
+          },
+          {
+            "year": 2017,
+            "title": "Universum Prescription: Regularization Using Unlabeled Data",
+            "cited_by": 34
+          },
+          {
+            "year": 2017,
+            "title": "Which Encoding is the Best for Text Classification in Chinese, English, Japanese and Korean?",
+            "cited_by": 88
+          }
+        ]
+      },
+      "Nesterov": {
+        "citing_works_count": 2,
+        "unique_refs_matched": 2,
+        "matched_author_names": [
+          "Yurii E. Nesterov"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2167732364",
+            "ref_year": 2004,
+            "ref_title": "Smooth minimization of non-smooth functions",
+            "matched_author": "Yurii E. Nesterov",
+            "all_authors": [
+              "Yurii E. Nesterov"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2030161963",
+            "ref_year": 2012,
+            "ref_title": "Gradient methods for minimizing composite functions",
+            "matched_author": "Yurii E. Nesterov",
+            "all_authors": [
+              "Yurii E. Nesterov"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2010,
+            "title": "Learning feature hierarchies for object recognition",
+            "cited_by": 1
+          },
+          {
+            "year": 2015,
+            "title": "Deep learning with Elastic Averaging SGD",
+            "cited_by": 529
+          }
+        ]
+      },
+      "Nemirovski": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Tikhonov": {
+        "citing_works_count": 3,
+        "unique_refs_matched": 2,
+        "matched_author_names": [
+          "Alexander N. Tikhonov",
+          "Andre\u012d Nikolaevich Tikhonov"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2971788173",
+            "ref_year": 1943,
+            "ref_title": "On the stability of inverse problems",
+            "matched_author": "Andre\u012d Nikolaevich Tikhonov",
+            "all_authors": [
+              "Andre\u012d Nikolaevich Tikhonov"
+            ],
+            "cited_by_count_in_corpus": 3
+          },
+          {
+            "ref_id": "https://openalex.org/W2009511046",
+            "ref_year": 1963,
+            "ref_title": "Solution of incorrectly formulated problems and the regularization method",
+            "matched_author": "Alexander N. Tikhonov",
+            "all_authors": [
+              "Alexander N. Tikhonov"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2022,
+            "title": "A Data-Augmentation Is Worth A Thousand Samples: Exact Quantification From Analytical Augmented Sample Moments",
+            "cited_by": 21
+          },
+          {
+            "year": 2022,
+            "title": "A Data-Augmentation is Worth a Thousand Samples: Analytical Moments and Sampling-Free Training",
+            "cited_by": 28
+          },
+          {
+            "year": 2022,
+            "title": "The Effects of Regularization and Data Augmentation Are Class Dependent",
+            "cited_by": 143
+          }
+        ]
+      },
+      "Zhuravlev": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kovalevsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Schlesinger": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Vintsyuk": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Stratonovich": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Pinsker": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Levenshtein": {
+        "citing_works_count": 1,
+        "unique_refs_matched": 1,
+        "matched_author_names": [
+          "V.I. Levenshtein"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W1647671624",
+            "ref_year": 1965,
+            "ref_title": "Binary Codes capable of currecting deletions, insertions, and reversals",
+            "matched_author": "V.I. Levenshtein",
+            "all_authors": [
+              "V.I. Levenshtein"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2025,
+            "title": "LiveBench: A Challenging, Contamination-Limited LLM Benchmark",
+            "cited_by": 740
+          }
+        ]
+      },
+      "Dobrushin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Levin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Feldbaum": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Tsypkin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Yakubovich": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Lyapunov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Arnold": {
+        "citing_works_count": 1,
+        "unique_refs_matched": 1,
+        "matched_author_names": [
+          "Vladimir I. Arnold"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2126479355",
+            "ref_year": 1989,
+            "ref_title": "Mathematical Methods of Classical Mechanics",
+            "matched_author": "Vladimir I. Arnold",
+            "all_authors": [
+              "Vladimir I. Arnold"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2026,
+            "title": "LeHami: Symplectic Latent Dynamics Toward Long-Horizon Rollouts in World Models",
+            "cited_by": 5
+          }
+        ]
+      },
+      "Krein": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Gelfand": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Vovk": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Gammerman": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Shiryaev": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Dynkin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Krasovsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Subbotin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Lupanov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Yablonsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kronrod": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Adelson-Velsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Landis": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Brudno": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Brusentsov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kabulov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Chavchanidze": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Schmidhuber": {
+        "citing_works_count": 79,
+        "unique_refs_matched": 35,
+        "matched_author_names": [
+          "Jfirgen Schmidhuber",
+          "J\u00fcrgen Schmidhuber"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2084920657",
+            "ref_year": 1990,
+            "ref_title": "An on-line algorithm for dynamic reinforcement learning and planning in reactive environments",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 3
+          },
+          {
+            "ref_id": "https://openalex.org/W172298727",
+            "ref_year": 1991,
+            "ref_title": "A Possibility for Implementing Curiosity and Boredom in Model-Building Neural Controllers",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2036317923",
+            "ref_year": 1992,
+            "ref_title": "Learning Complex, Extended Sequences Using the Principle of History Compression",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1994618660",
+            "ref_year": 1992,
+            "ref_title": "Learning Factorial Codes by Predictability Minimization",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2107484626",
+            "ref_year": 1993,
+            "ref_title": "Discovering Predictable Classifications",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber",
+              "D. Prelinger"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2041455057",
+            "ref_year": 1996,
+            "ref_title": "Semilinear Predictability Minimization Produces Well-Known Feature Detectors",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber",
+              "Martin Eldracher",
+              "Bernhard Foltin"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2912811302",
+            "ref_year": 1997,
+            "ref_title": "Flat Minima",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Sepp Hochreiter",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2064675550",
+            "ref_year": 1997,
+            "ref_title": "Long Short-Term Memory",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Sepp Hochreiter",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 19
+          },
+          {
+            "ref_id": "https://openalex.org/W1490862430",
+            "ref_year": 2005,
+            "ref_title": "Evolving Modular Fast-Weight Networks for Control",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Faustino J. Gomez",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2079735306",
+            "ref_year": 2005,
+            "ref_title": "Framewise phoneme classification with bidirectional LSTM and other neural network architectures",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Alex Graves",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2125303539",
+            "ref_year": 2005,
+            "ref_title": "Modeling systems with internal state using evolino",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Daan Wierstra",
+              "Faustino J. Gomez",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2127141656",
+            "ref_year": 2006,
+            "ref_title": "Connectionist temporal classification: labelling unsegmented sequence data with recurrent neural networks",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Alex Graves",
+              "Santiago Fern\u00e1ndez",
+              "Faustino J. Gomez",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2147107577",
+            "ref_year": 2007,
+            "ref_title": "Training Recurrent Networks by Evolino",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber",
+              "Daan Wierstra",
+              "Matteo Gagliolo",
+              "Faustino J. Gomez"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2122585011",
+            "ref_year": 2009,
+            "ref_title": "A Novel Connectionist System for Unconstrained Handwriting Recognition",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Alexander Graves",
+              "Marcus Liwicki",
+              "Santiago Fern\u00e1ndez",
+              "Roman Bertolami",
+              "Horst Bunke",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2132424367",
+            "ref_year": 2010,
+            "ref_title": "Deep, Big, Simple Neural Nets for Handwritten Digit Recognition",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Dan Claudiu Ciresan",
+              "Ueli Meier",
+              "Luca Maria Gambardella",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 2
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2009,
+            "title": "Dynamic Factor Graphs for Time Series Modeling",
+            "cited_by": 56
+          },
+          {
+            "year": 2010,
+            "title": "Final thesis for the fulfilment of the requirements for the degree of MSc. in Applied Computing Science Improving Score Matching for learning statistical models of natural images",
+            "cited_by": 0
+          },
+          {
+            "year": 2011,
+            "title": "Learning Representations by Maximizing Compression",
+            "cited_by": 16
+          },
+          {
+            "year": 2012,
+            "title": "Convolutional Neural Networks Applied to House Numbers Digit Classification",
+            "cited_by": 459
+          },
+          {
+            "year": 2012,
+            "title": "Deep Learning Made Easier by Linear Transformations in Perceptrons",
+            "cited_by": 225
+          }
+        ]
+      },
+      "Werbos": {
+        "citing_works_count": 3,
+        "unique_refs_matched": 3,
+        "matched_author_names": [
+          "Paul J. Werbos"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W1573503290",
+            "ref_year": 1974,
+            "ref_title": "Beyond Regression : \"New Tools for Prediction and Analysis in the Behavioral Sciences",
+            "matched_author": "Paul J. Werbos",
+            "all_authors": [
+              "Paul J. Werbos"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1971129545",
+            "ref_year": 1988,
+            "ref_title": "Generalization of backpropagation with application to a recurrent gas market model",
+            "matched_author": "Paul J. Werbos",
+            "all_authors": [
+              "Paul J. Werbos"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2150355110",
+            "ref_year": 1990,
+            "ref_title": "Backpropagation through time: what it does and how to do it",
+            "matched_author": "Paul J. Werbos",
+            "all_authors": [
+              "Paul J. Werbos"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2015,
+            "title": "Deep learning",
+            "cited_by": 113971
+          },
+          {
+            "year": 2017,
+            "title": "Predicting Deeper into the Future of Semantic Segmentation",
+            "cited_by": 297
+          },
+          {
+            "year": 2026,
+            "title": "Parallel Stochastic Gradient-Based Planning for World Models",
+            "cited_by": 20
+          }
+        ]
+      },
+      "Fukushima": {
+        "citing_works_count": 20,
+        "unique_refs_matched": 4,
+        "matched_author_names": [
+          "Kunihiko Fukushima"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2010315761",
+            "ref_year": 1975,
+            "ref_title": "Cognitron: A self-organizing multilayered neural network",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W613766092",
+            "ref_year": 1980,
+            "ref_title": "Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima"
+            ],
+            "cited_by_count_in_corpus": 4
+          },
+          {
+            "ref_id": "https://openalex.org/W197865394",
+            "ref_year": 1982,
+            "ref_title": "Neocognitron: A Self-Organizing Neural Network Model for a Mechanism of Visual Pattern Recognition",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima",
+              "Sei Miyake"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W407547601",
+            "ref_year": 1982,
+            "ref_title": "Neocognitron: A new algorithm for pattern recognition tolerant of deformations and shifts in position",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima",
+              "Sei Miyake"
+            ],
+            "cited_by_count_in_corpus": 15
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 1989,
+            "title": "Backpropagation Applied to Handwritten Zip Code Recognition",
+            "cited_by": 15647
+          },
+          {
+            "year": 1989,
+            "title": "Handwritten Digit Recognition with a Back-Propagation Network",
+            "cited_by": 5550
+          },
+          {
+            "year": 1990,
+            "title": "Optical Character Recognition and Neural-Net Chips",
+            "cited_by": 16
+          },
+          {
+            "year": 1991,
+            "title": "An analog neural network processor with programmable topology",
+            "cited_by": 168
+          },
+          {
+            "year": 1994,
+            "title": "Neural Network Applications in Character Recognition and Document Analysis",
+            "cited_by": 3
+          }
+        ]
+      },
+      "Linnainmaa": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      }
+    },
+    "top_10_works_audit": [
+      {
+        "year": 2015,
+        "title": "Deep learning",
+        "cited_by_count": 113971,
+        "total_refs": 91,
+        "soviet_hits": []
+      },
+      {
+        "year": 1998,
+        "title": "Gradient-based learning applied to document recognition",
+        "cited_by_count": 75882,
+        "total_refs": 105,
+        "soviet_hits": [
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1995,
+            "ref_title": "Comparison of learning algorithms for handwritten digit recognition"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1994,
+            "ref_title": "Measuring the VC-Dimension of a Learning Machine"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1992,
+            "ref_title": "Local Learning Algorithms"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1992,
+            "ref_title": "A training algorithm for optimal margin classifiers"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1993,
+            "ref_title": "Learning Curves: Asymptotic Values and Rate of Convergence"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1995,
+            "ref_title": "The Nature of Statistical Learning Theory"
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "title": "Backpropagation Applied to Handwritten Zip Code Recognition",
+        "cited_by_count": 15647,
+        "total_refs": 6,
+        "soviet_hits": []
+      },
+      {
+        "year": 2006,
+        "title": "Dimensionality Reduction by Learning an Invariant Mapping",
+        "cited_by_count": 7020,
+        "total_refs": 17,
+        "soviet_hits": []
+      },
+      {
+        "year": 2015,
+        "title": "Character-level Convolutional Networks for Text Classification",
+        "cited_by_count": 6330,
+        "total_refs": 32,
+        "soviet_hits": [
+          {
+            "pioneer": "Polyak",
+            "matched_author": "Boris T. Polyak",
+            "ref_year": 1964,
+            "ref_title": "Some methods of speeding up the convergence of iteration methods"
+          }
+        ]
+      },
+      {
+        "year": 1989,
+        "title": "Handwritten Digit Recognition with a Back-Propagation Network",
+        "cited_by_count": 5550,
+        "total_refs": 7,
+        "soviet_hits": []
+      },
+      {
+        "year": 2013,
+        "title": "Spectral Networks and Locally Connected Networks on Graphs",
+        "cited_by_count": 5520,
+        "total_refs": 20,
+        "soviet_hits": []
+      },
+      {
+        "year": 2005,
+        "title": "Learning a Similarity Metric Discriminatively, with Application to Face Verification",
+        "cited_by_count": 5338,
+        "total_refs": 19,
+        "soviet_hits": []
+      },
+      {
+        "year": 2017,
+        "title": "Geometric Deep Learning: Going beyond Euclidean data",
+        "cited_by_count": 5011,
+        "total_refs": 129,
+        "soviet_hits": []
+      },
+      {
+        "year": 2018,
+        "title": "A Closer Look at Spatiotemporal Convolutions for Action Recognition",
+        "cited_by_count": 4714,
+        "total_refs": 45,
+        "soviet_hits": []
+      }
+    ]
+  },
+  "bengio": {
+    "author_display_name": "Yoshua Bengio",
+    "openalex_id": "https://openalex.org/A5086198262",
+    "openalex_works_count": 1382,
+    "fetched_works": 1177,
+    "cited_by_count": 774060,
+    "unique_referenced_works": 20976,
+    "resolved_referenced_works": 20529,
+    "resolution_rate_pct": 97.87,
+    "pioneer_hits": {
+      "Kolmogorov": {
+        "citing_works_count": 2,
+        "unique_refs_matched": 2,
+        "matched_author_names": [
+          "A. Kolmogorov",
+          "A. N. Kolmogorov"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W3131845830",
+            "ref_year": 1933,
+            "ref_title": "Sulla determinazione empirica di una legge di distribuzione",
+            "matched_author": "A. Kolmogorov",
+            "all_authors": [
+              "A. Kolmogorov"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2005097301",
+            "ref_year": 1968,
+            "ref_title": "Three approaches to the quantitative definition of information *",
+            "matched_author": "A. N. Kolmogorov",
+            "all_authors": [
+              "A. N. Kolmogorov"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2000,
+            "title": "Taking on the curse of dimensionality in joint distributions using neural networks",
+            "cited_by": 145
+          },
+          {
+            "year": 2009,
+            "title": "Learning Deep Architectures for AI",
+            "cited_by": 1139
+          }
+        ]
+      },
+      "Ivakhnenko": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Galushkin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Vapnik": {
+        "citing_works_count": 49,
+        "unique_refs_matched": 21,
+        "matched_author_names": [
+          "Vladimir N. Vapnik"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W5594912",
+            "ref_year": 1982,
+            "ref_title": "Estimation of Dependences Based on Empirical Data: Springer Series in Statistics (Springer Series in Statistics)",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 7
+          },
+          {
+            "ref_id": "https://openalex.org/W2155195660",
+            "ref_year": 1991,
+            "ref_title": "Principles of Risk Minimization for Learning Theory",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2087347434",
+            "ref_year": 1992,
+            "ref_title": "A training algorithm for optimal margin classifiers",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Bernhard E. Boser",
+              "Isabelle Guyon",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 16
+          },
+          {
+            "ref_id": "https://openalex.org/W2056763477",
+            "ref_year": 1992,
+            "ref_title": "Local Learning Algorithms",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "L\u00e9on Bottou",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 4
+          },
+          {
+            "ref_id": "https://openalex.org/W2134429390",
+            "ref_year": 1993,
+            "ref_title": "Learning Curves: Asymptotic Values and Rate of Convergence",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Corinna Cortes",
+              "L. D. Jackel",
+              "Sara A. Solla",
+              "Vladimir N. Vapnik",
+              "John S. Denker"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1998255116",
+            "ref_year": 1994,
+            "ref_title": "Measuring the VC-Dimension of a Learning Machine",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik",
+              "Esther Levin",
+              "Yann LeCun"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1667072054",
+            "ref_year": 1995,
+            "ref_title": "Comparison of learning algorithms for handwritten digit recognition",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Yann LeCun",
+              "L. D. Jackel",
+              "L\u00e9on Bottou",
+              "A. Brunot",
+              "Corinna Cortes",
+              "John S. Denker"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W4239510810",
+            "ref_year": 1995,
+            "ref_title": "Support-Vector Networks",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Corinna Cortes",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 14
+          },
+          {
+            "ref_id": "https://openalex.org/W2156909104",
+            "ref_year": 1995,
+            "ref_title": "The Nature of Statistical Learning Theory",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 12
+          },
+          {
+            "ref_id": "https://openalex.org/W2102909657",
+            "ref_year": 1996,
+            "ref_title": "Incorporating invariances in support vector learning machines",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Bernhard Sch\u00f6lkopf",
+              "Chris J. C. Burges",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2055522016",
+            "ref_year": 1997,
+            "ref_title": "Comparing support vector machines with Gaussian kernels to radial basis function classifiers",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Bernhard Sch\u00f6lkopf",
+              "Kah-Kay Sung",
+              "Chris J. C. Burges",
+              "Federico Girosi",
+              "Partha Niyogi",
+              "Tomaso Poggio"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W3216665638",
+            "ref_year": 1997,
+            "ref_title": "Density estimation using support vector machines",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir Vovk",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2148603752",
+            "ref_year": 1999,
+            "ref_title": "Statistical Learning Theory",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Yuhai Wu",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 5
+          },
+          {
+            "ref_id": "https://openalex.org/W2126326837",
+            "ref_year": 1999,
+            "ref_title": "Support vector machines for histogram-based image classification",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Olivier Chapelle",
+              "Patrick Haffner",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W4230674625",
+            "ref_year": 2000,
+            "ref_title": "The Nature of Statistical Learning Theory",
+            "matched_author": "Vladimir N. Vapnik",
+            "all_authors": [
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 1993,
+            "title": "Generalization of a Parametric Learning Rule",
+            "cited_by": 12
+          },
+          {
+            "year": 1998,
+            "title": "Gradient-based learning applied to document recognition",
+            "cited_by": 75882
+          },
+          {
+            "year": 1999,
+            "title": "Object Recognition with Gradient-Based Learning",
+            "cited_by": 1363
+          },
+          {
+            "year": 2000,
+            "title": "A Neural Support Vector Network architecture with adaptive kernels",
+            "cited_by": 17
+          },
+          {
+            "year": 2000,
+            "title": "Probabilistic neural network models for sequential data",
+            "cited_by": 4
+          }
+        ]
+      },
+      "Chervonenkis": {
+        "citing_works_count": 1,
+        "unique_refs_matched": 1,
+        "matched_author_names": [
+          "Alexey Ya. Chervonenkis"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2014850687",
+            "ref_year": 2010,
+            "ref_title": "Machine learning classification with confidence: Application of transductive conformal predictors to MRI-based diagnostic and prognostic markers in depression",
+            "matched_author": "Alexey Ya. Chervonenkis",
+            "all_authors": [
+              "Ilia Nouretdinov",
+              "Sergi G. Costafreda",
+              "Alex Gammerman",
+              "Alexey Ya. Chervonenkis",
+              "Vladimir Vovk",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2023,
+            "title": "Predictive Inference with Feature Conformal Prediction",
+            "cited_by": 44
+          }
+        ]
+      },
+      "Aizerman": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Braverman": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Rozonoer": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Tsetlin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Bongard": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Glushkov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kantorovich": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Pontryagin": {
+        "citing_works_count": 1,
+        "unique_refs_matched": 1,
+        "matched_author_names": [
+          "L. S. Pontryagin"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W1587799944",
+            "ref_year": 2018,
+            "ref_title": "Mathematical Theory of Optimal Processes",
+            "matched_author": "L. S. Pontryagin",
+            "all_authors": [
+              "L. S. Pontryagin"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2022,
+            "title": "Continuous-Time Meta-Learning with Forward Mode Differentiation",
+            "cited_by": 24
+          }
+        ]
+      },
+      "Polyak": {
+        "citing_works_count": 6,
+        "unique_refs_matched": 2,
+        "matched_author_names": [
+          "Boris T. Polyak"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W1988720110",
+            "ref_year": 1964,
+            "ref_title": "Some methods of speeding up the convergence of iteration methods",
+            "matched_author": "Boris T. Polyak",
+            "all_authors": [
+              "Boris T. Polyak"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2086161653",
+            "ref_year": 1992,
+            "ref_title": "Acceleration of Stochastic Approximation by Averaging",
+            "matched_author": "Boris T. Polyak",
+            "all_authors": [
+              "Boris T. Polyak",
+              "Anatoli Juditsky"
+            ],
+            "cited_by_count_in_corpus": 4
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2012,
+            "title": "Practical Recommendations for Gradient-Based Training of Deep Architectures",
+            "cited_by": 3152
+          },
+          {
+            "year": 2013,
+            "title": "Pylearn2: a machine learning research library",
+            "cited_by": 327
+          },
+          {
+            "year": 2017,
+            "title": "Fraternal Dropout",
+            "cited_by": 33
+          },
+          {
+            "year": 2018,
+            "title": "A Walk with SGD",
+            "cited_by": 161
+          },
+          {
+            "year": 2022,
+            "title": "Continuous-Time Meta-Learning with Forward Mode Differentiation",
+            "cited_by": 24
+          }
+        ]
+      },
+      "Nesterov": {
+        "citing_works_count": 8,
+        "unique_refs_matched": 5,
+        "matched_author_names": [
+          "Yurii E. Nesterov"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2936995161",
+            "ref_year": 1983,
+            "ref_title": "A method for solving the convex programming problem with convergence rate O(1/k^2)",
+            "matched_author": "Yurii E. Nesterov",
+            "all_authors": [
+              "Yurii E. Nesterov"
+            ],
+            "cited_by_count_in_corpus": 4
+          },
+          {
+            "ref_id": "https://openalex.org/W1806104592",
+            "ref_year": 2000,
+            "ref_title": "Squared Functional Systems and Optimization Problems",
+            "matched_author": "Yurii E. Nesterov",
+            "all_authors": [
+              "Yurii E. Nesterov"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2169713291",
+            "ref_year": 2007,
+            "ref_title": "Primal-dual subgradient methods for convex problems",
+            "matched_author": "Yurii E. Nesterov",
+            "all_authors": [
+              "Yurii E. Nesterov"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1980412153",
+            "ref_year": 2008,
+            "ref_title": "Confidence level solutions for stochastic programming",
+            "matched_author": "Yurii E. Nesterov",
+            "all_authors": [
+              "Yurii E. Nesterov",
+              "Jean-Philippe Vial"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2030161963",
+            "ref_year": 2012,
+            "ref_title": "Gradient methods for minimizing composite functions",
+            "matched_author": "Yurii E. Nesterov",
+            "all_authors": [
+              "Yurii E. Nesterov"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2012,
+            "title": "Advances in Optimizing Recurrent Networks",
+            "cited_by": 53
+          },
+          {
+            "year": 2012,
+            "title": "Practical Recommendations for Gradient-Based Training of Deep Architectures",
+            "cited_by": 3152
+          },
+          {
+            "year": 2013,
+            "title": "Advances in optimizing recurrent networks",
+            "cited_by": 576
+          },
+          {
+            "year": 2015,
+            "title": "BinaryConnect: Training Deep Neural Networks with binary weights during propagations",
+            "cited_by": 3422
+          },
+          {
+            "year": 2017,
+            "title": "Deep Complex Networks",
+            "cited_by": 1118
+          }
+        ]
+      },
+      "Nemirovski": {
+        "citing_works_count": 4,
+        "unique_refs_matched": 3,
+        "matched_author_names": [
+          "Arkadi S. Nemirovski"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2089559088",
+            "ref_year": 2004,
+            "ref_title": "Prox-Method with Rate of Convergence O (1/ t) for Variational Inequalities with Lipschitz Continuous Monotone Operators and Smooth Convex-Concave Saddle Point Problems",
+            "matched_author": "Arkadi S. Nemirovski",
+            "all_authors": [
+              "Arkadi S. Nemirovski"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W4251616545",
+            "ref_year": 2009,
+            "ref_title": "Robust Optimization",
+            "matched_author": "Arkadi S. Nemirovski",
+            "all_authors": [
+              "Aharon Ben\u2010Tal",
+              "Laurent El Ghaoui",
+              "Arkadi S. Nemirovski"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W1992208280",
+            "ref_year": 2009,
+            "ref_title": "Robust Stochastic Approximation Approach to Stochastic Programming",
+            "matched_author": "Arkadi S. Nemirovski",
+            "all_authors": [
+              "Arkadi S. Nemirovski",
+              "Anatoli Juditsky",
+              "Guanghui Lan",
+              "Alexander Shapiro"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2019,
+            "title": "Interpolated Adversarial Training: Achieving Robust Neural Networks Without Sacrificing Too Much Accuracy",
+            "cited_by": 94
+          },
+          {
+            "year": 2020,
+            "title": "A Learning-Based Algorithm to Quickly Compute Good Primal Solutions for Stochastic Integer Programs",
+            "cited_by": 55
+          },
+          {
+            "year": 2022,
+            "title": "Controlled Sparsity Via Constrained Optimization Or: How I Learned to Stop Tuning Penalties and Love Constraints",
+            "cited_by": 42
+          },
+          {
+            "year": 2022,
+            "title": "Interpolated Adversarial Training: Achieving robust neural networks without sacrificing too much accuracy",
+            "cited_by": 32
+          }
+        ]
+      },
+      "Tikhonov": {
+        "citing_works_count": 1,
+        "unique_refs_matched": 1,
+        "matched_author_names": [
+          "Alexander N. Tikhonov"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2149846618",
+            "ref_year": 1978,
+            "ref_title": "Solutions of Ill-Posed Problems.",
+            "matched_author": "Alexander N. Tikhonov",
+            "all_authors": [
+              "John B. Bell",
+              "Alexander N. Tikhonov",
+              "V.Ya. Arsenin"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2003,
+            "title": "Statistical Learning Algorithms Applied to Automobile Insurance Ratemaking",
+            "cited_by": 37
+          }
+        ]
+      },
+      "Zhuravlev": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kovalevsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Schlesinger": {
+        "citing_works_count": 1,
+        "unique_refs_matched": 1,
+        "matched_author_names": [
+          "Mor Schlesinger"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2912906518",
+            "ref_year": 2019,
+            "ref_title": "ML for Flood Forecasting at Scale",
+            "matched_author": "Mor Schlesinger",
+            "all_authors": [
+              "Sella Nevo",
+              "Vova Anisimov",
+              "Gal Elidan",
+              "Ran El\u2010Yaniv",
+              "Pete Giencke",
+              "Yotam Gigi"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2022,
+            "title": "Tackling Climate Change with Machine Learning",
+            "cited_by": 2386
+          }
+        ]
+      },
+      "Vintsyuk": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Stratonovich": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Pinsker": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Levenshtein": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Dobrushin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Levin": {
+        "citing_works_count": 3,
+        "unique_refs_matched": 3,
+        "matched_author_names": [
+          "Leonid A. Levin",
+          "Levin U. L. Brinkmann"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2029308360",
+            "ref_year": 1970,
+            "ref_title": "THE COMPLEXITY OF FINITE OBJECTS AND THE DEVELOPMENT OF THE CONCEPTS OF INFORMATION AND RANDOMNESS BY MEANS OF THE THEORY OF ALGORITHMS",
+            "matched_author": "Leonid A. Levin",
+            "all_authors": [
+              "Alexander K. Zvonkin",
+              "Leonid A. Levin"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2053086236",
+            "ref_year": 1991,
+            "ref_title": "Checking computations in polylogarithmic time",
+            "matched_author": "Leonid A. Levin",
+            "all_authors": [
+              "L\u00e1szl\u00f3 Babai",
+              "Lance Fortnow",
+              "Leonid A. Levin",
+              "M\u00e1ri\u00f3 Szegedy"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W4402713326",
+            "ref_year": 2024,
+            "ref_title": "How large language models can reshape collective intelligence",
+            "matched_author": "Levin U. L. Brinkmann",
+            "all_authors": [
+              "Jason W. Burton",
+              "Ezequiel Lopez-Lopez",
+              "Shahar Hechtlinger",
+              "Zoe Rahwan",
+              "Samuel Aeschbach",
+              "Michiel A. Bakker"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2025,
+            "title": "RL, but don't do anything I wouldn't do",
+            "cited_by": 8
+          },
+          {
+            "year": 2026,
+            "title": "How to Verify Probabilistic Consistency of Predictive Models",
+            "cited_by": 0
+          },
+          {
+            "year": 2026,
+            "title": "Imagining and building wise machines: the centrality of AI metacognition",
+            "cited_by": 54
+          }
+        ]
+      },
+      "Feldbaum": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Tsypkin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Yakubovich": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Lyapunov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Arnold": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Krein": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Gelfand": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Vovk": {
+        "citing_works_count": 3,
+        "unique_refs_matched": 5,
+        "matched_author_names": [
+          "Vladimir Vovk"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W3216665638",
+            "ref_year": 1997,
+            "ref_title": "Density estimation using support vector machines",
+            "matched_author": "Vladimir Vovk",
+            "all_authors": [
+              "Vladimir Vovk",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1553101044",
+            "ref_year": 2005,
+            "ref_title": "Algorithmic Learning in a Random World",
+            "matched_author": "Vladimir Vovk",
+            "all_authors": [
+              "Vladimir Vovk",
+              "Alex Gammerman",
+              "Glenn Shafer"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2171585602",
+            "ref_year": 2007,
+            "ref_title": "A tutorial on conformal prediction",
+            "matched_author": "Vladimir Vovk",
+            "all_authors": [
+              "Glenn R. Shafer",
+              "Vladimir Vovk"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2014850687",
+            "ref_year": 2010,
+            "ref_title": "Machine learning classification with confidence: Application of transductive conformal predictors to MRI-based diagnostic and prognostic markers in depression",
+            "matched_author": "Vladimir Vovk",
+            "all_authors": [
+              "Ilia Nouretdinov",
+              "Sergi G. Costafreda",
+              "Alex Gammerman",
+              "Alexey Ya. Chervonenkis",
+              "Vladimir Vovk",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1594344279",
+            "ref_year": 2011,
+            "ref_title": "Regression Conformal Prediction with Nearest Neighbours",
+            "matched_author": "Vladimir Vovk",
+            "all_authors": [
+              "Harris Papadopoulos",
+              "Vladimir Vovk",
+              "Alex Gammerman"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2002,
+            "title": "Kernel Matching Pursuit",
+            "cited_by": 346
+          },
+          {
+            "year": 2023,
+            "title": "DEUP: Direct Epistemic Uncertainty Prediction",
+            "cited_by": 185
+          },
+          {
+            "year": 2023,
+            "title": "Predictive Inference with Feature Conformal Prediction",
+            "cited_by": 44
+          }
+        ]
+      },
+      "Gammerman": {
+        "citing_works_count": 2,
+        "unique_refs_matched": 3,
+        "matched_author_names": [
+          "Alex Gammerman"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W1553101044",
+            "ref_year": 2005,
+            "ref_title": "Algorithmic Learning in a Random World",
+            "matched_author": "Alex Gammerman",
+            "all_authors": [
+              "Vladimir Vovk",
+              "Alex Gammerman",
+              "Glenn Shafer"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2014850687",
+            "ref_year": 2010,
+            "ref_title": "Machine learning classification with confidence: Application of transductive conformal predictors to MRI-based diagnostic and prognostic markers in depression",
+            "matched_author": "Alex Gammerman",
+            "all_authors": [
+              "Ilia Nouretdinov",
+              "Sergi G. Costafreda",
+              "Alex Gammerman",
+              "Alexey Ya. Chervonenkis",
+              "Vladimir Vovk",
+              "Vladimir N. Vapnik"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1594344279",
+            "ref_year": 2011,
+            "ref_title": "Regression Conformal Prediction with Nearest Neighbours",
+            "matched_author": "Alex Gammerman",
+            "all_authors": [
+              "Harris Papadopoulos",
+              "Vladimir Vovk",
+              "Alex Gammerman"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 2023,
+            "title": "DEUP: Direct Epistemic Uncertainty Prediction",
+            "cited_by": 185
+          },
+          {
+            "year": 2023,
+            "title": "Predictive Inference with Feature Conformal Prediction",
+            "cited_by": 44
+          }
+        ]
+      },
+      "Shiryaev": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Dynkin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Krasovsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Subbotin": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Lupanov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Yablonsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kronrod": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Adelson-Velsky": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Landis": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Brudno": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Brusentsov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Kabulov": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Chavchanidze": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      },
+      "Schmidhuber": {
+        "citing_works_count": 237,
+        "unique_refs_matched": 68,
+        "matched_author_names": [
+          "Jfirgen Schmidhuber",
+          "J\u00fcrgen Schmidhuber"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W172298727",
+            "ref_year": 1991,
+            "ref_title": "A Possibility for Implementing Curiosity and Boredom in Model-Building Neural Controllers",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1863227302",
+            "ref_year": 1991,
+            "ref_title": "Curious model-building control systems",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2036317923",
+            "ref_year": 1992,
+            "ref_title": "Learning Complex, Extended Sequences Using the Principle of History Compression",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 10
+          },
+          {
+            "ref_id": "https://openalex.org/W1994618660",
+            "ref_year": 1992,
+            "ref_title": "Learning Factorial Codes by Predictability Minimization",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 3
+          },
+          {
+            "ref_id": "https://openalex.org/W2089217417",
+            "ref_year": 1992,
+            "ref_title": "Learning to Control Fast-Weight Memories: An Alternative to Dynamic Recurrent Networks",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2151687858",
+            "ref_year": 1996,
+            "ref_title": "Sequential neural text compression",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber",
+              "Selina Heil"
+            ],
+            "cited_by_count_in_corpus": 4
+          },
+          {
+            "ref_id": "https://openalex.org/W2912811302",
+            "ref_year": 1997,
+            "ref_title": "Flat Minima",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Sepp Hochreiter",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 9
+          },
+          {
+            "ref_id": "https://openalex.org/W2912185451",
+            "ref_year": 1997,
+            "ref_title": "HQ-Learning",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Marco Wiering",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2064675550",
+            "ref_year": 1997,
+            "ref_title": "Long Short-Term Memory",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Sepp Hochreiter",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 137
+          },
+          {
+            "ref_id": "https://openalex.org/W2334856263",
+            "ref_year": 1997,
+            "ref_title": "Low-Complexity Art",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1486056878",
+            "ref_year": 1997,
+            "ref_title": "Shifting Inductive Bias with Success-Story Algorithm, Adaptive Levin Search, and Incremental Self-Improvement",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "J\u00fcrgen Schmidhuber",
+              "Jieyu Zhao",
+              "Marco Wiering"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1580890024",
+            "ref_year": 1999,
+            "ref_title": "Reinforcement Learning Soccer Teams with Incomplete World Models",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Marco Wiering",
+              "Rafa\u0142 Sa\u0142ustowicz",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W2136848157",
+            "ref_year": 2000,
+            "ref_title": "Learning to Forget: Continual Prediction with LSTM",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Felix A. Gers",
+              "J\u00fcrgen Schmidhuber",
+              "Fred Cummins"
+            ],
+            "cited_by_count_in_corpus": 9
+          },
+          {
+            "ref_id": "https://openalex.org/W2100649405",
+            "ref_year": 2000,
+            "ref_title": "Recurrent nets that time and count",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Felix A. Gers",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1534403125",
+            "ref_year": 2002,
+            "ref_title": "Learning the Long-Term Structure of the Blues",
+            "matched_author": "J\u00fcrgen Schmidhuber",
+            "all_authors": [
+              "Douglas Eck",
+              "J\u00fcrgen Schmidhuber"
+            ],
+            "cited_by_count_in_corpus": 1
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 1995,
+            "title": "Hierarchical Recurrent Neural Networks for Long-Term Dependencies",
+            "cited_by": 452
+          },
+          {
+            "year": 2000,
+            "title": "A Neural Probabilistic Language Model",
+            "cited_by": 549
+          },
+          {
+            "year": 2003,
+            "title": "Bias learning, knowledge sharing",
+            "cited_by": 58
+          },
+          {
+            "year": 2005,
+            "title": "Hierarchical Probabilistic Neural Network Language Model.",
+            "cited_by": 1114
+          },
+          {
+            "year": 2006,
+            "title": "Neural Probabilistic Language Models",
+            "cited_by": 645
+          }
+        ]
+      },
+      "Werbos": {
+        "citing_works_count": 7,
+        "unique_refs_matched": 3,
+        "matched_author_names": [
+          "Paul J. Werbos"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W1573503290",
+            "ref_year": 1974,
+            "ref_title": "Beyond Regression : \"New Tools for Prediction and Analysis in the Behavioral Sciences",
+            "matched_author": "Paul J. Werbos",
+            "all_authors": [
+              "Paul J. Werbos"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W1971129545",
+            "ref_year": 1988,
+            "ref_title": "Generalization of backpropagation with application to a recurrent gas market model",
+            "matched_author": "Paul J. Werbos",
+            "all_authors": [
+              "Paul J. Werbos"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W2150355110",
+            "ref_year": 1990,
+            "ref_title": "Backpropagation through time: what it does and how to do it",
+            "matched_author": "Paul J. Werbos",
+            "all_authors": [
+              "Paul J. Werbos"
+            ],
+            "cited_by_count_in_corpus": 4
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 1991,
+            "title": "Artificial neural networks and their application to sequence recognition",
+            "cited_by": 63
+          },
+          {
+            "year": 2003,
+            "title": "Comment am\u00e9liorer la capacit\u00e9 de g\u00e9n\u00e9ralisation des algorithmes d'apprentissage pour la prise de d\u00e9cisions financi\u00e8res",
+            "cited_by": 1
+          },
+          {
+            "year": 2013,
+            "title": "On the difficulty of training Recurrent Neural Networks",
+            "cited_by": 6294
+          },
+          {
+            "year": 2015,
+            "title": "Deep learning",
+            "cited_by": 113971
+          },
+          {
+            "year": 2020,
+            "title": "BabyAI 1.1",
+            "cited_by": 39
+          }
+        ]
+      },
+      "Fukushima": {
+        "citing_works_count": 15,
+        "unique_refs_matched": 5,
+        "matched_author_names": [
+          "Kunihiko Fukushima"
+        ],
+        "sample_refs": [
+          {
+            "ref_id": "https://openalex.org/W2010315761",
+            "ref_year": 1975,
+            "ref_title": "Cognitron: A self-organizing multilayered neural network",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima"
+            ],
+            "cited_by_count_in_corpus": 2
+          },
+          {
+            "ref_id": "https://openalex.org/W613766092",
+            "ref_year": 1980,
+            "ref_title": "Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima"
+            ],
+            "cited_by_count_in_corpus": 9
+          },
+          {
+            "ref_id": "https://openalex.org/W197865394",
+            "ref_year": 1982,
+            "ref_title": "Neocognitron: A Self-Organizing Neural Network Model for a Mechanism of Visual Pattern Recognition",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima",
+              "Sei Miyake"
+            ],
+            "cited_by_count_in_corpus": 1
+          },
+          {
+            "ref_id": "https://openalex.org/W407547601",
+            "ref_year": 1982,
+            "ref_title": "Neocognitron: A new algorithm for pattern recognition tolerant of deformations and shifts in position",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima",
+              "Sei Miyake"
+            ],
+            "cited_by_count_in_corpus": 4
+          },
+          {
+            "ref_id": "https://openalex.org/W2068470708",
+            "ref_year": 1988,
+            "ref_title": "Neocognitron: A hierarchical neural network capable of visual pattern recognition",
+            "matched_author": "Kunihiko Fukushima",
+            "all_authors": [
+              "Kunihiko Fukushima"
+            ],
+            "cited_by_count_in_corpus": 2
+          }
+        ],
+        "sample_citing_works": [
+          {
+            "year": 1998,
+            "title": "Gradient-based learning applied to document recognition",
+            "cited_by": 75882
+          },
+          {
+            "year": 1999,
+            "title": "Object Recognition with Gradient-Based Learning",
+            "cited_by": 1363
+          },
+          {
+            "year": 2009,
+            "title": "Learning Deep Architectures for AI",
+            "cited_by": 1139
+          },
+          {
+            "year": 2012,
+            "title": "Unsupervised Feature Learning and Deep Learning: A Review and New Perspectives",
+            "cited_by": 298
+          },
+          {
+            "year": 2013,
+            "title": "Challenges in Representation Learning: A Report on Three Machine Learning Contests",
+            "cited_by": 1973
+          }
+        ]
+      },
+      "Linnainmaa": {
+        "citing_works_count": 0,
+        "unique_refs_matched": 0,
+        "matched_author_names": [],
+        "sample_refs": [],
+        "sample_citing_works": []
+      }
+    },
+    "top_10_works_audit": [
+      {
+        "year": 2015,
+        "title": "Deep learning",
+        "cited_by_count": 113971,
+        "total_refs": 91,
+        "soviet_hits": []
+      },
+      {
+        "year": 1998,
+        "title": "Gradient-based learning applied to document recognition",
+        "cited_by_count": 75882,
+        "total_refs": 105,
+        "soviet_hits": [
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1995,
+            "ref_title": "Comparison of learning algorithms for handwritten digit recognition"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1994,
+            "ref_title": "Measuring the VC-Dimension of a Learning Machine"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1992,
+            "ref_title": "Local Learning Algorithms"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1992,
+            "ref_title": "A training algorithm for optimal margin classifiers"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1993,
+            "ref_title": "Learning Curves: Asymptotic Values and Rate of Convergence"
+          },
+          {
+            "pioneer": "Vapnik",
+            "matched_author": "Vladimir N. Vapnik",
+            "ref_year": 1995,
+            "ref_title": "The Nature of Statistical Learning Theory"
+          }
+        ]
+      },
+      {
+        "year": 2014,
+        "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+        "cited_by_count": 33990,
+        "total_refs": 24,
+        "soviet_hits": []
+      },
+      {
+        "year": 2014,
+        "title": "Learning Phrase Representations using RNN Encoder\u2013Decoder for Statistical Machine Translation",
+        "cited_by_count": 28275,
+        "total_refs": 27,
+        "soviet_hits": []
+      },
+      {
+        "year": 2017,
+        "title": "Graph Attention Networks",
+        "cited_by_count": 25232,
+        "total_refs": 41,
+        "soviet_hits": []
+      },
+      {
+        "year": 2010,
+        "title": "Understanding the difficulty of training deep feedforward neural networks",
+        "cited_by_count": 25128,
+        "total_refs": 14,
+        "soviet_hits": []
+      },
+      {
+        "year": 2020,
+        "title": "Generative adversarial networks",
+        "cited_by_count": 23044,
+        "total_refs": 24,
+        "soviet_hits": []
+      },
+      {
+        "year": 2016,
+        "title": "Deep Learning",
+        "cited_by_count": 22140,
+        "total_refs": 0,
+        "soviet_hits": []
+      },
+      {
+        "year": 2014,
+        "title": "Empirical Evaluation of Gated Recurrent Neural Networks on Sequence Modeling",
+        "cited_by_count": 20936,
+        "total_refs": 17,
+        "soviet_hits": []
+      },
+      {
+        "year": 2013,
+        "title": "Representation Learning: A Review and New Perspectives",
+        "cited_by_count": 18142,
+        "total_refs": 228,
+        "soviet_hits": []
+      }
+    ]
+  },
+  "galushkin_works": [
+    {
+      "year": 1970,
+      "title": "Comparison of the optimization criteria of the adaptive systems of pattern recognition",
+      "venue": "zbMATH Open",
+      "lang": "ru",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1973,
+      "title": "On the comparison of tests for optimization of adaptive pattern recognition systems",
+      "venue": "Cybernetics and Systems Analysis",
+      "lang": "en",
+      "cites": 1,
+      "doi": "https://doi.org/10.1007/bf01070697",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1973,
+      "title": "\u00dcber Anpassungsalgorithmen in mehrschichtigen Systemen der Zeichenerkennung",
+      "venue": "zbMATH Open",
+      "lang": "uk",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1977,
+      "title": "Kontinuierliche Modelle mehrschichtiger Zeichenerkennungssysteme",
+      "venue": "zbMATH Open",
+      "lang": "ru",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1989,
+      "title": "\u0418\u0437\u0431\u0440\u0430\u043d\u043d\u044b\u0435 \u043f\u0440\u043e\u0438\u0437\u0432\u0435\u0434\u0435\u043d\u0438\u044f : \u043f\u043e\u0432\u0435\u0441\u0442\u0438, \u0440\u0430\u0441\u0441\u043a\u0430\u0437\u044b, \u0441\u043a\u0430\u0437\u043a\u0438, \u0440\u043e\u043c\u0430\u043d, \u043f\u044c\u0435\u0441\u044b",
+      "venue": "\u0421\u043e\u0432\u0435\u0442\u0441\u043a\u0438\u0439 \u043f\u0438\u0441\u0430\u0442\u0435\u043b\u044c eBooks",
+      "lang": "ru",
+      "cites": 3,
+      "doi": null,
+      "author_record": "A. I\ufe20u\ufe21. Galushkin"
+    },
+    {
+      "year": 1990,
+      "title": "\u0413\u0430\u043c\u0431\u0443\u0440\u0433\u0441\u043a\u0438\u0439 \u0441\u0447\u0435\u0442 : \u0441\u0442\u0430\u0442\u044c\u0438, \u0432\u043e\u0441\u043f\u043e\u043c\u0438\u043d\u0430\u043d\u0438\u044f, \u044d\u0441\u0441\u0435 : 1914-1933",
+      "venue": "\u0421\u043e\u0432\u0435\u0442\u0441\u043a\u0438\u0439 \u043f\u0438\u0441\u0430\u0442\u0435\u043b\u044c eBooks",
+      "lang": "ru",
+      "cites": 68,
+      "doi": null,
+      "author_record": "A. I\ufe20u\ufe21. Galushkin"
+    },
+    {
+      "year": 1990,
+      "title": "Assessment of reconfiguring algorithms for MIMD architectures",
+      "venue": "Cybernetics and Systems Analysis",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1007/bf01068609",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1991,
+      "title": "Neuromathematics: methods for solving problems on neurocomputers",
+      "venue": "zbMATH Open",
+      "lang": "ru",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Neurocomputers and neuromathematics",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 6,
+      "doi": "https://doi.org/10.1109/rnns.1992.268514",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Neuromathematics: the methods of solving problems on neurocomputers",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 6,
+      "doi": "https://doi.org/10.1109/rnns.1992.268515",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Adaptive neural network algorithm for solving linear algebra problems",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 4,
+      "doi": "https://doi.org/10.1109/rnns.1992.268602",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Continual neural networks",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 2,
+      "doi": "https://doi.org/10.1109/rnns.1992.268523",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Neural network expert system",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 2,
+      "doi": "https://doi.org/10.1109/rnns.1992.268517",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Custom-made digital neurochip",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 1,
+      "doi": "https://doi.org/10.1109/rnns.1992.268574",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Structure optimization of multilayer neural networks with cross connections",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1109/rnns.1992.268584",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "About sorting problems solution on neurocomputer",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1109/rnns.1992.268526",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1992,
+      "title": "Information data base on neurocomputers 'Neurobank'",
+      "venue": "IEEE Symposium on Neuroinformatics and Neurocomputers",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1109/rnns.1992.268527",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 1994,
+      "title": "The quantum neurocomputer",
+      "venue": "Journal of the British Interplanetary Society",
+      "lang": "en",
+      "cites": 4,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2001,
+      "title": "Zhurnaly \"Vestnik literatury\" (1919-1922)",
+      "venue": "The Slavic and East European Journal",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.2307/3086150",
+      "author_record": "A. I\ufe20u\ufe21. Galushkin"
+    },
+    {
+      "year": 2003,
+      "title": "Neurocomputer processing of the images in the task of tuberculosis contageons identification",
+      "venue": "International Conference on Neural Information Processing",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1109/iconip.2002.1199030",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2004,
+      "title": "Base optoelectronic three-dimensional technique in aspect of neural computers build-up",
+      "venue": "International Conference on Neural Information Processing",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1109/iconip.2002.1198183",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2004,
+      "title": "Neural Network Classification Algorithm for the Small Size Training Set Situation in the Task of Thin-Walled Constructions Fatigue Destruction Control",
+      "venue": "Lecture notes in computer science",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1007/978-3-540-30499-9_199",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2005,
+      "title": "\u041b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u043d\u0430\u044f \u0436\u0438\u0437\u043d\u044c \u0420\u043e\u0441\u0441\u0438\u0438 1920-\u0445 \u0433\u043e\u0434\u043e\u0432 : \u0441\u043e\u0431\u044b\u0442\u0438\u044f, \u043e\u0442\u0437\u044b\u0432\u044b \u0441\u043e\u0432\u0440\u0435\u043c\u0435\u043d\u043d\u0438\u043a\u043e\u0432, \u0431\u0438\u0431\u043b\u0438\u043e\u0433\u0440\u0430\u0444\u0438\u044f",
+      "venue": "A.M. Gorky Institute of World Literature of the Russian Academy of Sciences eBooks",
+      "lang": "ru",
+      "cites": 16,
+      "doi": null,
+      "author_record": "A. I\ufe20u\ufe21. Galushkin"
+    },
+    {
+      "year": 2005,
+      "title": "Continual neural networks",
+      "venue": "IEEE International Conference on Neural Networks/IEEE ... International Conference on Neural Networks",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1109/ijcnn.1993.713940",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2006,
+      "title": "Neural Network Recognition of Spherical Bodies Set Grain-Size Distribution Using Envelope of Surface",
+      "venue": "International Joint Conference on Neural Networks (IJCNN)",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.1109/ijcnn.2006.247107",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2007,
+      "title": "Neural Networks Theory",
+      "venue": "CERN Document Server (European Organization for Nuclear Research)",
+      "lang": "en",
+      "cites": 95,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2007,
+      "title": "\u00abNeuromathematics\u00bb - Open platform to accelerate complex applied math problems solutions using neural network algorithms",
+      "venue": "IEEE International Conference on Neural Networks/IEEE ... International Conference on Neural Networks",
+      "lang": "en",
+      "cites": 1,
+      "doi": "https://doi.org/10.1109/ijcnn.2007.4371121",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2008,
+      "title": "CIMSA 2008 ORGANIZING COMMITTEE",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2012,
+      "title": "Detention of minors from repeated crimes",
+      "venue": "\u0412\u0435\u0441\u0442\u043d\u0438\u043a \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0433\u043e \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0430 \u0434\u0440\u0443\u0436\u0431\u044b \u043d\u0430\u0440\u043e\u0434\u043e\u0432. \u0421\u0435\u0440\u0438\u044f: \u042e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438",
+      "lang": "en",
+      "cites": 1,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2012,
+      "title": "International theoretical and practical conference \u00abLaw enforcement and human rights activity in Russia and abroad at the present period\u00bb",
+      "venue": "\u0412\u0435\u0441\u0442\u043d\u0438\u043a \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0433\u043e \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0430 \u0434\u0440\u0443\u0436\u0431\u044b \u043d\u0430\u0440\u043e\u0434\u043e\u0432. \u0421\u0435\u0440\u0438\u044f: \u042e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2012,
+      "title": "\"\u041b\u0438\u0442\u0435\u0440\u0430\u0442\u0443\u0440\u043d\u043e\u0435 \u043d\u0430\u0441\u043b\u0435\u0434\u0441\u0442\u0432\u043e\" \u0437\u0430 80 \u043b\u0435\u0442 : \u0443\u043a\u0430\u0437\u0430\u0442\u0435\u043b\u0438 \u043a \u0442\u043e\u043c\u0430\u043c 1-103 \u0437\u0430 1931-2011 \u0433\u043e\u0434\u044b",
+      "venue": "A.M. Gorky Institute of World Literature of the Russian Academy of Sciences eBooks",
+      "lang": "ru",
+      "cites": 0,
+      "doi": null,
+      "author_record": "A. I\ufe20u\ufe21. Galushkin"
+    },
+    {
+      "year": 2013,
+      "title": "Questions of Modern Civil Society Development in Russian Federation",
+      "venue": "",
+      "lang": "en",
+      "cites": 8,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2013,
+      "title": "Courts of General Jurisdiction in Russian Federation as an Instrument of Human Rights and Freedoms Protection",
+      "venue": "",
+      "lang": "en",
+      "cites": 3,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2013,
+      "title": "Private Arbitration Courts in Russian Federation: Functionality, Competence, Practice, Application",
+      "venue": "",
+      "lang": "en",
+      "cites": 1,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2013,
+      "title": "Questions of Fair Justice and Judicial Authority Functioning in Russian Federation",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2013,
+      "title": "Organizational and Legal Bases of the Nationality Institute and its Place in the System of Rights in Russia",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2013,
+      "title": "Lawyer Status in Russian Federation: Legal Status and Acquisition",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2013,
+      "title": "Legal Regulation of Immigration in Russian Federation and Questions of Human Migration Process Regulation on the Territories of the Post-Soviet States",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "The Parallel Approach to the Conjugate Gradient Learning Algorithm for the Feedforward Neural Networks",
+      "venue": "Lecture notes in computer science",
+      "lang": "en",
+      "cites": 29,
+      "doi": "https://doi.org/10.1007/978-3-319-07173-2_2",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "Neural Networks Realizations Using Memristors",
+      "venue": "International Conference on Engineering and Telecommunication (EnT)",
+      "lang": "en",
+      "cites": 8,
+      "doi": "https://doi.org/10.1109/ent.2014.24",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "THEORETICAL AND PRACTICAL QUESTIONS OF THE PAYMENT CARD'S USE AS A PAYMENT METHOD IS RUSSIA AND ABROAD",
+      "venue": "American Journal of Applied Sciences",
+      "lang": "en",
+      "cites": 3,
+      "doi": "https://doi.org/10.3844/ajassp.2014.1757.1760",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "Quantitative determination of fault tolerance for neuronetwork devices of infocommunication systems",
+      "venue": "International Crimean Conference Microwave and Telecommunication Technology",
+      "lang": "en",
+      "cites": 3,
+      "doi": "https://doi.org/10.1109/crmico.2014.6959416",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "Neural network technologies for information systems security",
+      "venue": "IEEE Symposium on Computational Intelligence for Security and Defense Applications (CISDA)",
+      "lang": "en",
+      "cites": 3,
+      "doi": "https://doi.org/10.1109/cisda.2014.7035632",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "Offender risk assessment in delinquent minors and probation service in the USA",
+      "venue": "DOAJ (DOAJ: Directory of Open Access Journals)",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "Challenges of Modern Era: \u0421yberterrorism and Cybercrime",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "National Information Security in Russian Federation and Abroad",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "Criminal Prosecution in Russian Federation: Organizational and Legal Questions of Attorney Participation",
+      "venue": "",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "To the question of the legal regulation of the activity on the information and telecommunication network Internet prospects",
+      "venue": "\u0412\u0435\u0441\u0442\u043d\u0438\u043a \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0433\u043e \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0430 \u0434\u0440\u0443\u0436\u0431\u044b \u043d\u0430\u0440\u043e\u0434\u043e\u0432. \u0421\u0435\u0440\u0438\u044f: \u042e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2014,
+      "title": "To the question of ensuring protection of the state secret at the international cooperation",
+      "venue": "\u0412\u0435\u0441\u0442\u043d\u0438\u043a \u0420\u043e\u0441\u0441\u0438\u0439\u0441\u043a\u043e\u0433\u043e \u0443\u043d\u0438\u0432\u0435\u0440\u0441\u0438\u0442\u0435\u0442\u0430 \u0434\u0440\u0443\u0436\u0431\u044b \u043d\u0430\u0440\u043e\u0434\u043e\u0432. \u0421\u0435\u0440\u0438\u044f: \u042e\u0440\u0438\u0434\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u043d\u0430\u0443\u043a\u0438",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "The research of memristor-based neural network components operation accuracy in control and communication systems",
+      "venue": "International Siberian Conference on Control and Communications",
+      "lang": "en",
+      "cites": 28,
+      "doi": "https://doi.org/10.1109/sibcon.2015.7147034",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "Internet in Modern Russia: History of Development, Place and Role",
+      "venue": "Asian Social Science",
+      "lang": "en",
+      "cites": 14,
+      "doi": "https://doi.org/10.5539/ass.v11n18p305",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "A Hybrid Clustering Algorithm: The FastDBSCAN",
+      "venue": "International Conference on Engineering and Telecommunication (EnT)",
+      "lang": "en",
+      "cites": 14,
+      "doi": "https://doi.org/10.1109/ent.2015.31",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "A New Interpretability Criteria for Neuro-Fuzzy Systems for Nonlinear Classification",
+      "venue": "Lecture notes in computer science",
+      "lang": "en",
+      "cites": 13,
+      "doi": "https://doi.org/10.1007/978-3-319-19324-3_41",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "Education in the Field of National Information Security in the Russian Federation and Abroad",
+      "venue": "Journal of Computer Science",
+      "lang": "en",
+      "cites": 12,
+      "doi": "https://doi.org/10.3844/jcssp.2015.988.994",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "To The Question Of The Concepts \"National Security\", \"Information Security\", \"National Information Security\" Meanings",
+      "venue": "Pravoza\u015ditnik",
+      "lang": "en",
+      "cites": 8,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "Theoretical and Legal Aspects of Cyber Warfare",
+      "venue": "Mediterranean Journal of Social Sciences",
+      "lang": "en",
+      "cites": 1,
+      "doi": "https://doi.org/10.5901/mjss.2016.v7n1p570",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "LEGAL BASES OF THE UNION OF SOUTH AMERICAN NATIONS FORMATION AND DEVELOPMENT: THEORETICAL LEGAL ASPECT",
+      "venue": "Bulletin of the Moscow State Regional University (Jurisprudence)",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.18384/2310-6794-2015-3-8-11",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "To the Question of the Computer Wars History",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "About Place and Role of Information and Communication Technologies, Information Security at the Present Stage",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2015,
+      "title": "\u0413\u0438\u0431\u0440\u0438\u0434\u043d\u044b\u0439 \u0430\u043b\u0433\u043e\u0440\u0438\u0442\u043c \u043a\u043b\u0430\u0441\u0442\u0435\u0440\u0438\u0437\u0430\u0446\u0438\u0438 FastDBSCAN",
+      "venue": "\u0422\u0440\u0443\u0434\u044b \u041c\u043e\u0441\u043a\u043e\u0432\u0441\u043a\u043e\u0433\u043e \u0444\u0438\u0437\u0438\u043a\u043e-\u0442\u0435\u0445\u043d\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u0438\u043d\u0441\u0442\u0438\u0442\u0443\u0442\u0430",
+      "lang": "ru",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "\u0410\u043d\u0434\u0440\u0435\u0439 \u0411\u0435\u043b\u044b\u0439 : \u0430\u0432\u0442\u043e\u0431\u0438\u043e\u0433\u0440\u0430\u0444\u0438\u0447\u0435\u0441\u043a\u0438\u0435 \u0441\u0432\u043e\u0434\u044b : \u043c\u0430\u0442\u0435\u0440\u0438\u0430\u043b \u043a \u0431\u0438\u043e\u0433\u0440\u0430\u0444\u0438\u0438, \u0440\u0430\u043a\u0443\u0440\u0441 \u043a \u0434\u043d\u0435\u0432\u043d\u0438\u043a\u0443, \u0440\u0435\u0433\u0438\u0441\u0442\u0440\u0430\u0446\u0438\u043e\u043d\u043d\u044b\u0435 \u0437\u0430\u043f\u0438\u0441\u0438, \u0434\u043d\u0435\u0432\u043d\u0438\u043a\u0438 1930-\u0445 \u0433\u043e\u0434\u043e\u0432",
+      "venue": "",
+      "lang": "ru",
+      "cites": 25,
+      "doi": null,
+      "author_record": "A. I\ufe20u\ufe21. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "A New Proposition of the Activation Function for Significant Improvement of Neural Networks Performance",
+      "venue": "Lecture notes in computer science",
+      "lang": "en",
+      "cites": 8,
+      "doi": "https://doi.org/10.1007/978-3-319-39378-0_4",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "A New Method for Generating Nonlinear Correction Models of Dynamic Objects Based on Semantic Genetic Programming",
+      "venue": "Lecture notes in computer science",
+      "lang": "en",
+      "cites": 5,
+      "doi": "https://doi.org/10.1007/978-3-319-39384-1_22",
+      "author_record": "Alexander I. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "TO THE QUESTION OF MODELS OF ANALYSIS ASSESSING FINANCIAL CONDITION OF THE EDUCATIONAL ORGANIZATION OF HIGHER EDUCATION",
+      "venue": "MIR (Modernization Innovation Research)",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.18184/2079-4665.2016.7.1.147.150",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "Information and Communication Technologies Use for the Competitiveness of Business Organizations",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "Some Problems of Information-Communication Technologies Implementation in the Activity of Enterprise Structures of Education and Science",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "Opportunities and Prospects of Business in Relation to Structures of Education and Science",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "To the Question of Some Aspects of the Information and Communication Network Internet Development",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2016,
+      "title": "Prospects for Using Information and Communication Technologies to Improve the Competitiveness of Entrepreneurial Structures in the Sphere of Education and Science",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "Foresight Methods in Pedagogical Design of University Learning Environment",
+      "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+      "lang": "en",
+      "cites": 43,
+      "doi": "https://doi.org/10.12973/eurasia.2017.01003a",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "Regional Investment Policy: Analysis and Assessment of the Investment Environment State",
+      "venue": "Eurasian Journal of Analytical Chemistry",
+      "lang": "en",
+      "cites": 30,
+      "doi": "https://doi.org/10.12973/ejac.2017.00215a",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "Pedagogical Readiness of Mathematics Teachers to Implement Innovative Forms of Educational Activities",
+      "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+      "lang": "en",
+      "cites": 24,
+      "doi": "https://doi.org/10.12973/ejmste/80613",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "Risk Based Ecological Economics to Engineering Students",
+      "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+      "lang": "en",
+      "cites": 12,
+      "doi": "https://doi.org/10.12973/ejmste/80903",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "Towards successful implementation of CLIL courses in Russian universities",
+      "venue": "XLinguae",
+      "lang": "en",
+      "cites": 11,
+      "doi": "https://doi.org/10.18355/xl.2017.10.04.28",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "Depopulation of Europe and Russia as a factor of national security diminution",
+      "venue": "Revista ESPACIOS",
+      "lang": "en",
+      "cites": 3,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "Parameters of Entrepreneurial Organization Competitiveness in Current Economic Conditions",
+      "venue": "\u00c8konomika, pedagogika i pravo",
+      "lang": "en",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2017,
+      "title": "\u0417\u043d\u0430\u0447\u0435\u043d\u0438\u0435 \u0441\u0442\u0440\u0430\u0442\u0435\u0433\u0438\u0447\u0435\u0441\u043a\u043e\u0433\u043e \u043f\u043b\u0430\u043d\u0438\u0440\u043e\u0432\u0430\u043d\u0438\u044f \u0432 \u043e\u0431\u0435\u0441\u043f\u0435\u0447\u0435\u043d\u0438\u0438 \u0443\u0441\u0442\u043e\u0439\u0447\u0438\u0432\u043e\u0441\u0442\u0438 \u0440\u0430\u0437\u0432\u0438\u0442\u0438\u044f \u043f\u0440\u0435\u0434\u043f\u0440\u0438\u043d\u0438\u043c\u0430\u0442\u0435\u043b\u044c\u0441\u043a\u0438\u0445 \u0441\u0442\u0440\u0443\u043a\u0442\u0443\u0440 \u0441\u0444\u0435\u0440\u044b \u043e\u0431\u0440\u0430\u0437\u043e\u0432\u0430\u043d\u0438\u044f \u0438 \u043d\u0430\u0443\u043a\u0438: \u043f\u0440\u0430\u043a\u0442\u0438\u043a\u0430 \u0438 \u043f\u0440\u043e\u0431\u043b\u0435\u043c\u0430\u0442\u0438\u043a\u0430",
+      "venue": "Entrepreneur\u2019s Guide",
+      "lang": "ru",
+      "cites": 0,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "Forming the Basics of Future Mathematics Teachers\u2019 Professionalism by Means of Multimedia Technologies",
+      "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+      "lang": "en",
+      "cites": 37,
+      "doi": "https://doi.org/10.29333/ejmste/85034",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "Teaching of Mathematical Modeling Elements in the Mathematics Course of the Secondary School",
+      "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+      "lang": "en",
+      "cites": 34,
+      "doi": "https://doi.org/10.29333/ejmste/83561",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "Globalization and youth: philosophical analysis of challenges and ways to overcome them",
+      "venue": "XLinguae",
+      "lang": "en",
+      "cites": 15,
+      "doi": "https://doi.org/10.18355/xl.2018.11.02.20",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "The Institutional Model of Formation and Development of Industry 4.0 in the Conditions of Knowledge Economy\u2019s Formation",
+      "venue": "Studies in systems, decision and control",
+      "lang": "en",
+      "cites": 13,
+      "doi": "https://doi.org/10.1007/978-3-319-94310-7_22",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "The Use of Information and Communications Technology to Foster the Competitiveness of the Entrepreneurial Organizations within the Education and Science Sector",
+      "venue": "International Journal of Engineering & Technology",
+      "lang": "en",
+      "cites": 11,
+      "doi": "https://doi.org/10.14419/ijet.v7i3.14.16913",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "Philosophical analysis of information and communication environment",
+      "venue": "Electronic archive USPU",
+      "lang": "en",
+      "cites": 10,
+      "doi": null,
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "Aggressiveness and social aggression in the youth environment: philosophical and psychological field of interpretation",
+      "venue": "XLinguae",
+      "lang": "en",
+      "cites": 5,
+      "doi": "https://doi.org/10.18355/xl.2018.11.02.09",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2018,
+      "title": "The Role of Government in a Crypto-currency World",
+      "venue": "International Conference on Judicial, Administrative and Humanitarian Problems of State Structures and Economic Subjects (JAHP)",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.2991/jahp-18.2018.14",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "A philosophical-sociological diagnosis of youth subcultures in the context of social changes",
+      "venue": "XLinguae",
+      "lang": "en",
+      "cites": 23,
+      "doi": "https://doi.org/10.18355/xl.2019.12.02.14",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "Age Heterogeneity of STEM Educators",
+      "venue": "Eurasia Journal of Mathematics Science and Technology Education",
+      "lang": "en",
+      "cites": 7,
+      "doi": "https://doi.org/10.29333/ejmste/108429",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "History of the creation and activities of the League of Nations",
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "lang": "en",
+      "cites": 7,
+      "doi": "https://doi.org/10.31166/voprosyistorii201909statyi04",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "Philosophical view on the problem of degradation and regeneration as potential trends in interethnic communication culture",
+      "venue": "XLinguae",
+      "lang": "en",
+      "cites": 6,
+      "doi": "https://doi.org/10.18355/xl.2019.12.02.15",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "Russian language as a factor of soft power in cross-cultural communication: overcoming the crisis",
+      "venue": "XLinguae",
+      "lang": "en",
+      "cites": 6,
+      "doi": "https://doi.org/10.18355/xl.2019.12.04.13",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "Role of the International Criminal Court in protecting human rights and international security",
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "lang": "en",
+      "cites": 1,
+      "doi": "https://doi.org/10.31166/voprosyistorii201911statyi15",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "\u201cOutdoor\u201d Technology as Innovative Experience in Training Specialists in Social Work",
+      "venue": "Psychology and Law",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.17759/psylaw.2019090304",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "History of creation and activities of the Organization of American States",
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.31166/voprosyistorii201910statyi10",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2019,
+      "title": "International Monetary Fund in historical perspective",
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.31166/voprosyistorii201912statyi55",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2020,
+      "title": "History of the formation and development of Prosecutor\u2019s Office in the United Kingdom",
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "lang": "en",
+      "cites": 1,
+      "doi": "https://doi.org/10.31166/voprosyistorii202006statyi16",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2020,
+      "title": "History of the formation and development of the Prosecutor\u2019s office in the Republic of Austria",
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.31166/voprosyistorii202003statyi33",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2020,
+      "title": "The history of the formation and development of the prosecutor\u2019s office in the French Republic",
+      "venue": "OOO Zhurnal Voprosy Istorii",
+      "lang": "en",
+      "cites": 0,
+      "doi": "https://doi.org/10.31166/voprosyistorii202001statyi17",
+      "author_record": "Alexander A. Galushkin"
+    },
+    {
+      "year": 2021,
+      "title": "\u201cEvery Life Is Interesting\u2026\u201d. On Russian Literature of the First Third of the 20th Century: Selected Articles and Materials",
+      "venue": "A.M. Gorky Institute of World Literature of the Russian Academy of Sciences eBooks",
+      "lang": "en",
+      "cites": 1,
+      "doi": "https://doi.org/10.22455/lhl-2712-9020-2021-6",
+      "author_record": "A. I\ufe20u\ufe21. Galushkin"
+    }
+  ]
+}

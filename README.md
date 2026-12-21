@@ -1,39 +1,54 @@
-# The Hidden History of Soviet AI — Executable Proofs & Forensic Audit Suite
+# The Hidden History of Soviet AI — 16 Executable Proofs, Open Datasets & Forensic Citation Audits
 
-[![Verify Proofs](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml/badge.svg)](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml)
+[![Verify 16 Proofs](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml/badge.svg)](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/valeman/hiddensovietai/blob/main/notebooks/Hidden_Soviet_AI_16_Proofs.ipynb)
 [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25420505-blue.svg)](https://doi.org/10.5281/zenodo.25420505)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Deterministic, zero-dependency Python/NumPy implementations of **12 foundational Soviet machine learning, optimization, and control algorithms (1958–2005)** alongside the **verbatim citation audit ledger (`audits.json`)** from:
+Deterministic, zero-dependency Python/NumPy implementations of **16 foundational Soviet machine learning, optimization, information geometry, and control algorithms (1957–2005)** alongside frozen **open JSON/CSV datasets** (92 Cold War U.S. intelligence/translation dossiers, the 40-pillar AI origin attribution ledger, raw OpenAlex citation audits, and verbatim bibliography ledgers) from:
 
 > **Valery Manokhin (2026).** *The Hidden History of Soviet Artificial Intelligence: Seven Verbatim Citation Audits, Declassified Cold War Translations, and a 6-Axis Archival Coverage Framework (1930–1995).* Zenodo Open-Access Preprint. DOI: [`10.5281/zenodo.25420505`](https://doi.org/10.5281/zenodo.25420505)
 
 - **Open-Access Paper (Zenodo):** [zenodo.org/records/25420505](https://zenodo.org/records/25420505)
 - **Free 11-Chapter Open Web Book:** [hiddensovietai.com/book](https://hiddensovietai.com/book)
-- **92-Dossier Cold War U.S. Intelligence & Translation Ledger:** [hiddensovietai.com/what-did-the-west-know](https://hiddensovietai.com/what-did-the-west-know)
+- **92-Dossier Cold War U.S. Intelligence & Translation Vault:** [hiddensovietai.com/what-did-the-west-know](https://hiddensovietai.com/what-did-the-west-know)
 - **Interactive Browser Autodiff Lab (1959 BESM-2 vs. 1970 Linnainmaa):** [hiddensovietai.com/who-invented-backpropagation#besm-vs-linnainmaa-demo](https://hiddensovietai.com/who-invented-backpropagation#besm-vs-linnainmaa-demo)
 - **Interactive 40-Pillar Attribution Rubric:** [hiddensovietai.com/how-much-of-ai-came-from-ussr](https://hiddensovietai.com/how-much-of-ai-came-from-ussr)
 
 ---
 
-## Quick Start (Runs in < 2 Seconds)
+<p align="center">
+  <img src="assets/soviet_share_of_ai_40_pillars.png" alt="40-Pillar Soviet AI Attribution Audit" width="100%">
+</p>
+
+---
+
+## Quick Start (Runs in < 3 Seconds)
 
 ```bash
 git clone https://github.com/valeman/hiddensovietai.git
 cd hiddensovietai
 
-# 1. Zero-dependency (Python stdlib only): 1959 BESM-2 AD compiler vs. 1970 Linnainmaa
+# 1. Zero dependencies (Python stdlib only): 1959 BESM-2 AD vs. 1970 Linnainmaa
 python3 besm_autodiff_1959.py
 
-# 2. Full 12-algorithm verification suite (requires only numpy)
+# 2. Zero dependencies (Python stdlib only): reproduce 40-pillar rubric, Fisher test, Good-Turing & Cold War lags
+python3 scripts/reproduce_statistics.py
+
+# 3. Core 12 pure-NumPy proofs (E.1–E.12)
 python3 verify_appendix_e.py
+
+# 4. Extended 4 pure-NumPy proofs (E.13–E.16: Schlesinger EM, Chentsov Fisher-Rao, Ershov Hashing, Stratonovich HMM)
+python3 scripts/verify_em_chentsov_ershov.py
 ```
+
+Or click **Open in Colab** above to run all 16 proofs in your browser with zero local setup.
 
 ---
 
-## 12 Deterministic Verification Proofs (`verify_appendix_e.py`)
+## 16 Deterministic Verification Proofs (`E.1–E.16`)
 
-Every listing runs with fixed deterministic seeds and asserts exact algebraic or empirical tolerances (verified on Python 3.11+ / NumPy 2.x):
+Every proof uses fixed deterministic seeds and asserts exact algebraic or empirical tolerances on CI (Python 3.11 & 3.12):
 
 | Listing | Soviet Primary Source (Year, City) | Modern Counterpart / Benchmark | Verified Live Result |
 |---|---|---|---|
@@ -45,48 +60,52 @@ Every listing runs with fixed deterministic seeds and asserts exact algebraic or
 | **E.6** | B. Weisfeiler & A. Leman (1968, Moscow) | 1-WL color refinement (GNN expressivity ceiling) | Distinguishes non-isomorphic `G_A`/`G_B`; reproduces `C_6` vs. `K_3+K_3` 1-WL ceiling |
 | **E.7** | R. L. Stratonovich (1959, Moscow MSU) | Nonlinear Markov grid filter vs. EKF & Linear KF (Kalman 1960) | **30/30 wins** vs. EKF (`4.59` vs. `22.14` RMSE) & **30/30** vs. Linear KF (`12.91`) |
 | **E.8** | V. Vovk, A. Gammerman & G. Shafer (1999–2005) | Split Conformal Prediction distribution-free coverage | Empirical coverage `0.8007` / `0.9005` / `0.9540` vs. miscalibrated Gauss-MAD `0.7395` / `0.8185` / `0.8634` |
-| **E.9** | L. M. Beda, L. N. Korolev, N. V. Sukhikh & T. S. Frolova (1959, Moscow BESM-2, `JPRS 2696`) | 3-address computation-graph AD compiler vs. reverse accumulation | `max_abs_err = 1.110e-16` on `JPRS 2696` pp. 1–2 graph `a + b + sin(sqrt(x))` |
+| **E.9** | L. M. Beda, L. N. Korolev, N. V. Sukhikh & T. S. Frolova (1959, BESM-2, `JPRS 2696`) | 3-address computation-graph AD compiler vs. reverse accumulation | `max_abs_err = 1.110e-16` on `JPRS 2696` pp. 1–2 graph `a + b + sin(sqrt(x))` |
 | **E.10** | A. I. Galushkin (1974, Moscow MIPT, p. 185) | Arctan surrogate gradient vs. SpikingJelly `ATan` | `0.000e+00` float64 diff across 20,001 points; `20/20` hard-Heaviside XOR seeds (`100%`) |
 | **E.11** | M. A. Aizerman, E. M. Braverman & L. I. Rozonoer (1964, Moscow IPU) | Potential-function kernel trick (primal vs. dual) | Primal-dual error `1.421e-14`; concentric circles `99.0%` vs. `49.0%` linear |
 | **E.12** | T. P. Krasulina (1969–70, Leningrad) | Stochastic online PCA vs. Oja's rule (1982) | `|cos| = 0.99977` vs. `0.99977` ($d=12, T=8000$) |
+| **E.13** | M. I. Schlesinger (1968, Kiev, *Cybernetics*) | Iterative EM Gaussian mixture separation (pre-Dempster–Laird–Rubin 1977) | Monotonic log-likelihood verified (`-11878.65 → -8187.44`); mean recovery `< 0.035`, weight `< 0.003` |
+| **E.14** | N. N. Chentsov (1972, Moscow) | Fisher–Rao metric uniqueness & Markov contraction (information geometry / natural gradient) | Sufficient invariance `1.776e-15` (100 Dirichlet trials); coarse contraction max ratio `0.3925` |
+| **E.15** | A. P. Ershov (1957/58, Moscow) | Open-addressing linear-probing hashing (credited by Knuth, TAOCP Vol. 3) | `11,468` keys (`α=0.70`), `0` errors; empirical probes `2.198` vs. Knuth theory `2.166` |
+| **E.16** | R. L. Stratonovich (1960, Moscow MSU, SIAM *TPA*) | Finite-state conditional Markov (HMM) posterior filter (pre-Baum–Welch 1966) | Exact brute-force match across `19,683` state paths (`1.887e-15`) |
 
 ---
 
-## Forensic Citation Audits & Primary Documentary Evidence (`audits.json`)
+## Visual Evidence & Open Replication Datasets (`data/`)
 
-The companion ledger [`audits.json`](audits.json) summarizes verbatim full-text citation audits and primary Cold War documentary records explored in detail on [hiddensovietai.com](https://hiddensovietai.com/):
+<p align="center">
+  <img src="assets/cold_war_92_dossiers_translation_lag_chart.png" alt="92 Declassified Cold War US Intelligence Dossiers Translation Lag" width="100%">
+</p>
 
-- **Cold War Translation Infrastructure:** 92 declassified U.S. Intelligence, Commerce JPRS, USAF FTD/DTIC, RAND, NASA NTRS, and cover-to-cover Western scientific society dossiers (SIAM, ISA/Plenum, AMS, Pergamon). Across publicly circulated translated originals, median English availability lag was **7.0 months** (e.g., `JPRS 2696` published June 1960; `JPRS 37,803` sold publicly by the U.S. Dept. of Commerce for $6.00 in September 1966).
-- **Selected Verbatim Citation Audits:**
-  - **Attention & Kernels:** 0/14 landmark attention papers (2013–2021, 938,165 chars) cited Nadaraya (1964) or Aizerman et al. (1964) — [Interactive Audit](https://hiddensovietai.com/nadaraya-transformer-math)
-  - **Reinforcement Learning & Q-Learning:** 0/9 Soviet RL pillars across 548 pages of Sutton & Barto (2018); Watkins (1989) PhD cited Dynkin (`1/63`, dropping Moscow co-author Yushkevich on p. 230) and Watkins & Dayan (1992) dropped it (`0/14`) — [RL Audit](https://hiddensovietai.com/who-invented-reinforcement-learning) · [Q-Learning Audit](https://hiddensovietai.com/who-invented-q-learning)
-  - **EM, Information Geometry & Hashing:** Mikhail Schlesinger (Kiev, 1968, EM in English 9 years before Dempster–Laird–Rubin), N. N. Chentsov (1972, Fisher metric uniqueness), A. P. Ershov (1957/58, hashing credited by Knuth), and R. L. Stratonovich (1960, finite-state HMM filtering) — [Audit Track](https://hiddensovietai.com/who-invented-em-algorithm)
-  - **Associative Memory / Hopfield Networks:** Classical precursors (Amari 1972, Nakano 1972, Little 1974, Pastur & Figotin 1977–78 in Kharkov) and modern naming (Krotov & Hopfield 2016 → Ramsauer & Hochreiter 2021) — [Audit Track](https://hiddensovietai.com/who-invented-hopfield-networks)
-  - **Deep Learning Historiography:** 37/50 Soviet pioneers omitted in Schmidhuber (2015, 2022); 35/48 uncited across 2,104 OpenAlex works of Hinton, LeCun, and Bengio.
+<p align="center">
+  <img src="assets/kalman_vs_stratonovich_1959_audit.png" alt="Inside the Kalman Filter: Five Soviet Layers and Stratonovich 1959 Proof" width="100%">
+</p>
+
+All structured datasets are versioned directly in this repository (click CSV files to browse them interactively in GitHub):
+
+| File | Records | Description |
+|---|---|---|
+| [`data/soviet_share_40_pillars.csv`](data/soviet_share_40_pillars.csv) / [`.json`](data/soviet_share_40_pillars.json) | 40 pillars | 5-layer attribution rubric (`84.4%` Opt/Control, `65.6%` Neural/Kernels, `50.6%` equal-weighted, `0.0%` Modern DL/Compute) |
+| [`data/declassified_us_intel_dossiers_2026.csv`](data/declassified_us_intel_dossiers_2026.csv) / [`.json`](data/declassified_us_intel_dossiers_2026.json) | 88 (+4 baseline = 92) | Declassified CIA FOIA, Commerce JPRS, USAF FTD/DTIC, RAND, and NASA NTRS dossiers with dates, lags, and direct URLs |
+| [`data/godfathers_scientific_audit.json`](data/godfathers_scientific_audit.json) | 48 pioneers | Career citation audit across Hinton, LeCun, Bengio (2,104 OpenAlex works) and Schmidhuber (2015, 2022) |
+| [`data/LeCun_Bengio_OpenAlex_Raw_Audit_2026-12-14.json`](data/LeCun_Bengio_OpenAlex_Raw_Audit_2026-12-14.json) | Raw audit | Reproducible OpenAlex resolution snapshot (`2026-12-14`) |
+| [`audits.json`](audits.json) | 16 audits | Machine-readable summary of verbatim citation audits and numerical benchmarks |
 
 ---
 
-## Historical Fairness & Attribution Boundaries
+## Empirical Attribution Standard
 
-This repository strictly separates **publication priority**, **algebraic correspondence**, **public English circulation**, and **bibliographic credit** — and explicitly distinguishes structural Cold War network disconnection from personal misconduct:
+This repository reports only what primary archival documents, dated English translations, and verbatim bibliographies directly verify — without excusing systematic omissions behind a "language barrier" myth that the 92-dossier Cold War translation ledger refutes:
 
+- **English Availability vs. Systematic Omission:** Flagship Soviet breakthroughs circulated in English via cover-to-cover Western scientific society journals (SIAM, ISA/Plenum, AMS, Pergamon), publicly sold U.S. Dept. of Commerce JPRS editions (e.g., `JPRS 2696`, `JPRS 37,803` for `$6.00`), and open RAND reports within a median 7–8 months — yet went systematically uncited across canonical Western AI bibliographies (`0/14` attention papers citing Nadaraya 1964; `35/48` pioneers uncited across 2,104 OpenAlex works of Hinton, LeCun, and Bengio, with Hinton showing the steepest Soviet omission rate; `0/9` Soviet RL pillars in Sutton & Barto 2018; Watkins dropping Dynkin between his 1989 PhD and 1992 paper).
 - **1953 Symbolic Differentiation vs. 1959 BESM-2 AD Compiler:** J. F. Nolan (MIT, May 1953) and H. G. Kahrimanian (Temple, May 1953) demonstrated the earliest computer *symbolic* differentiation routines. Beda, Korolev, Sukhikh & Frolova (Moscow, 1959; `JPRS 2696`, June 1960) documented the earliest *program-transformation / 3-address computation-graph AD compiler* emitting compiled numerical derivative code on BESM-2.
-- **EM Precursors:** Schlesinger (Kiev, 1968) published an explicit EM-style mixture algorithm in English 9 years before Dempster–Laird–Rubin (1977), while earlier special cases existed (Newcomb 1886, Hartley 1958, Baum–Welch 1966–70).
-- **Independent Discovery:** J. MacQueen developed sequential $k$-means independently in 1962–1965 (published 1967), and R. E. Kalman's March 1960 linear filter paper preceded the English SIAM translation of Stratonovich (1959/1960).
+- **EM Precursors:** Schlesinger (Kiev, 1968) published an explicit iterative EM mixture algorithm in English 9 years before Dempster–Laird–Rubin (1977), while earlier special cases existed (Newcomb 1886, Hartley 1958, Baum–Welch 1966–70).
+- **Independent & Pre-Translation Timelines:** J. MacQueen developed sequential $k$-means independently in 1962–1965 (published 1967), and R. E. Kalman's March 1960 linear filter paper preceded the English SIAM translation of Stratonovich (1959/1960) (though Kolmogorov 1941 predated Kalman by 19 years, and Kalman met Stratonovich face-to-face at the June 1960 Moscow IFAC Congress).
 - **Attention Scope:** Listing E.1 proves an algebraic correspondence between Nadaraya's (1964) isotropic Gaussian kernel estimator and scaled dot-product softmax attention specifically under constant-norm keys (e.g., explicit L2 QK-normalization, $h^2 = \sqrt{d_k}$) — not under unnormalized pre-projection LayerNorm/RMSNorm.
-- **Fair Credits Recorded:** Kipf & Welling (2017) and Bronstein et al. (2021) explicitly credit Weisfeiler–Leman and Gromov; Sutton & Barto (2018) credit Pavlov (1927) and Tsetlin; Knuth (1973) explicitly credits Ershov (1957).
+- **Classified vs. Public Channels:** `scripts/reproduce_statistics.py` explicitly segregates classified CIA dossiers (declassified in 2018) from publicly circulated translations (Commerce JPRS, SIAM, ISA/Plenum, AMS, open RAND reports).
+- **Verified Fair Credits Recorded:** Kipf & Welling (2017) and Bronstein et al. (2021) explicitly credit Weisfeiler–Leman and Gromov; Sutton & Barto (2018) credit Pavlov (1927) and Tsetlin; Knuth (1973) explicitly credits Ershov (1957).
 
----
-
-## Repository Contents
-
-| File | Description |
-|---|---|
-| [`verify_appendix_e.py`](verify_appendix_e.py) | All 12 pure-NumPy algorithmic verifications (E.1–E.12), deterministic seeds |
-| [`besm_autodiff_1959.py`](besm_autodiff_1959.py) | Standalone stdlib-only Python reconstruction & benchmark of 1959 BESM-2 AD vs. 1970 Linnainmaa |
-| [`audits.json`](audits.json) | Machine-readable ledger of 16 forensic citation audits and numerical benchmarks |
-| [`citation.bib`](citation.bib) | BibTeX entries for the Zenodo preprint (`10.5281/zenodo.25420505`) and Open Web Book |
-| [`CITATION.cff`](CITATION.cff) | GitHub native citation metadata |
+Think a pillar score is wrong or we missed an earlier precursor? Open an issue using our [Challenge / Precursor templates](.github/ISSUE_TEMPLATE) or see [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ---
 
@@ -107,4 +126,4 @@ This repository strictly separates **publication priority**, **algebraic corresp
 
 ## License
 
-Code is released under the [MIT License](LICENSE) (`Copyright (c) 2026 Valery Manokhin`). Structured audit data (`audits.json`) is released under CC BY 4.0.
+Code is released under the [MIT License](LICENSE) (`Copyright (c) 2026 Valery Manokhin`). Structured audit datasets (`audits.json`, `data/*`) are released under CC BY 4.0.

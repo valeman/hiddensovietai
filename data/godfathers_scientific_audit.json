@@ -1,0 +1,1358 @@
+{
+  "generated_at": "2026-12-11T15:24:43Z",
+  "regimes": {
+    "balanced": {
+      "label": "Balanced Scientific Foundational Index (SFI)",
+      "weights": {
+        "priority": 0.35,
+        "scope": 0.35,
+        "citations": 0.15,
+        "lineage": 0.15
+      }
+    },
+    "priority": {
+      "label": "First-Invention Priority Regime",
+      "weights": {
+        "priority": 0.45,
+        "scope": 0.35,
+        "citations": 0.05,
+        "lineage": 0.15
+      }
+    },
+    "citation": {
+      "label": "Citation-Weighted Regime (OpenAlex Heavy)",
+      "weights": {
+        "priority": 0.2,
+        "scope": 0.25,
+        "citations": 0.4,
+        "lineage": 0.15
+      }
+    }
+  },
+  "sensitivity": {
+    "n_pioneers": 25,
+    "spearman_balanced_vs_priority": 0.922,
+    "spearman_balanced_vs_citation": 0.859
+  },
+  "stigler_pairs": [
+    {
+      "pair": "Galushkin (1973\u201374 / 2007) vs. Rumelhart\u2013Hinton\u2013Williams (1986)",
+      "concept": "Multilayer Backprop Synthesis",
+      "lead": "+12 yrs",
+      "orig_label": "Galushkin (Moscow, 1973\u201374)",
+      "orig_cites": 91,
+      "orig_url": "https://openalex.org/W4248640898",
+      "pop_label": "RHW (Nature 1986)",
+      "pop_cites": 41966,
+      "pop_url": "https://openalex.org/W1498436455",
+      "ratio": 461.2,
+      "kind": "Soviet vs. Western"
+    },
+    {
+      "pair": "Krasulina (1969) vs. Oja (1982)",
+      "concept": "Online Streaming PCA",
+      "lead": "+13 yrs",
+      "orig_label": "Krasulina (Leningrad, 1969)",
+      "orig_cites": 50,
+      "orig_url": "https://openalex.org/W2063588877",
+      "pop_label": "Oja (J. Math. Biol. 1982)",
+      "pop_cites": 2929,
+      "pop_url": "https://openalex.org/W2432567885",
+      "ratio": 58.6,
+      "kind": "Soviet vs. Western"
+    },
+    {
+      "pair": "Chervonenkis (Moscow) vs. Vapnik (Emigrated to Bell Labs 1990)",
+      "concept": "Same VC Theorem \u2014 Emigration Control",
+      "lead": "Co-Authors (0 yrs)",
+      "orig_label": "Chervonenkis (Career OpenAlex)",
+      "orig_cites": 6176,
+      "orig_url": "https://openalex.org/W4238284510",
+      "pop_label": "Vapnik (Career OpenAlex)",
+      "pop_cites": 233675,
+      "pop_url": "https://openalex.org/W4239510810",
+      "ratio": 37.8,
+      "kind": "Natural Experiment"
+    },
+    {
+      "pair": "Ivakhnenko (1971 GMDH) vs. Rumelhart\u2013Hinton\u2013Williams (1986)",
+      "concept": "Deep Multilayer Neural Nets",
+      "lead": "+21 yrs (1965 GMDH)",
+      "orig_label": "Ivakhnenko (Kiev, IEEE 1971)",
+      "orig_cites": 1951,
+      "orig_url": "https://openalex.org/W2150913357",
+      "pop_label": "RHW (Nature 1986)",
+      "pop_cites": 41966,
+      "pop_url": "https://openalex.org/W1498436455",
+      "ratio": 21.5,
+      "kind": "Soviet vs. Western"
+    },
+    {
+      "pair": "Fukushima (1980 Neocognitron) vs. LeCun (1998 LeNet-5 / 1989 CNN)",
+      "concept": "Convolutional Vision Nets",
+      "lead": "+9 yrs",
+      "orig_label": "Fukushima (Tokyo, 1980)",
+      "orig_cites": 7707,
+      "orig_url": "https://openalex.org/W613766092",
+      "pop_label": "LeCun (LeNet-5 1998; 1989=15,587)",
+      "pop_cites": 75558,
+      "pop_url": "https://openalex.org/W2112796928",
+      "ratio": 9.8,
+      "kind": "Japan Global Control"
+    },
+    {
+      "pair": "Polyak (1964 Heavy-Ball) vs. Rumelhart\u2013Hinton\u2013Williams (1986)",
+      "concept": "Momentum Optimization",
+      "lead": "+22 yrs",
+      "orig_label": "Polyak (Moscow IPU, 1964)",
+      "orig_cites": 4619,
+      "orig_url": "https://openalex.org/W1988720110",
+      "pop_label": "RHW (Nature 1986)",
+      "pop_cites": 41966,
+      "pop_url": "https://openalex.org/W1498436455",
+      "ratio": 9.1,
+      "kind": "Soviet vs. Western"
+    },
+    {
+      "pair": "Mockus (1975) vs. Jones\u2013Schonlau\u2013Welch (1998 EGO)",
+      "concept": "Bayesian Global Optimization",
+      "lead": "+24 yrs",
+      "orig_label": "Mockus (Vilnius, 1975)",
+      "orig_cites": 1273,
+      "orig_url": "https://openalex.org/W1529817821",
+      "pop_label": "Jones et al. (EGO 1998)",
+      "pop_cites": 10692,
+      "pop_url": "https://openalex.org/W1510052597",
+      "ratio": 8.4,
+      "kind": "Soviet vs. Western"
+    },
+    {
+      "pair": "Aizerman\u2013Braverman\u2013Rozonoer (1964) vs. Boser\u2013Guyon\u2013Vapnik (1992)",
+      "concept": "ML Kernel Trick / RKHS",
+      "lead": "+28 yrs",
+      "orig_label": "ABR (Moscow IPU, 1964)",
+      "orig_cites": 1834,
+      "orig_url": "https://openalex.org/W1526146785",
+      "pop_label": "Boser\u2013Guyon\u2013Vapnik (COLT 1992)",
+      "pop_cites": 15023,
+      "pop_url": "https://openalex.org/W2087347434",
+      "ratio": 8.2,
+      "kind": "Soviet vs. Western"
+    }
+  ],
+  "pioneers": {
+    "kolmogorov": {
+      "first_year": 1933,
+      "lead_years": 67,
+      "domains": [
+        "Measure-Theoretic Probability (1933)",
+        "Universal Function Superposition / KANs (1957)",
+        "Algorithmic Complexity / MDL (1965)",
+        "Stochastic Processes & Filtering (1941)",
+        "Information Theory & Epsilon-Entropy (1956)",
+        "Turbulence & Dynamical Systems (1941)"
+      ],
+      "domains_count": 6,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 95.2,
+      "sfi_priority": 98.4,
+      "sfi_citation": 87.1,
+      "oa_landmark_top": 1998,
+      "oa_landmark_sum3": 3254,
+      "oa_cites_used": 3254,
+      "landmark": {
+        "oa_work_id": "W1547322272",
+        "title": "Grundbegriffe der Wahrscheinlichkeitsrechnung",
+        "year": 1933,
+        "cited_by_count": 1998,
+        "doi": "10.1007/978-3-642-49888-6",
+        "oa_url": "https://openalex.org/W1547322272"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W1547322272",
+          "title": "Grundbegriffe der Wahrscheinlichkeitsrechnung",
+          "year": 1933,
+          "cited_by_count": 1998,
+          "doi": "10.1007/978-3-642-49888-6",
+          "oa_url": "https://openalex.org/W1547322272"
+        },
+        {
+          "oa_work_id": "W2005097301",
+          "title": "Three approaches to the quantitative definition of information *",
+          "year": 1968,
+          "cited_by_count": 838,
+          "doi": "10.1080/00207166808803030",
+          "oa_url": "https://openalex.org/W2005097301"
+        },
+        {
+          "oa_work_id": "W4238143865",
+          "title": "On the representation of continuous functions of many variables by superposition of continuous functions of one variable and addition",
+          "year": 1963,
+          "cited_by_count": 418,
+          "doi": "10.1090/trans2/028/04",
+          "oa_url": "https://openalex.org/W4238143865"
+        }
+      ],
+      "db_works": 2,
+      "db_students": 92,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 3,
+      "oa_author_id": null
+    },
+    "vapnik": {
+      "first_year": 1963,
+      "lead_years": 29,
+      "domains": [
+        "Statistical Learning Theory (ERM & SRM)",
+        "VC Dimension & Uniform Convergence (1968/71)",
+        "Maximum-Margin / Support Vector Machines (1963/92/95)",
+        "Kernel Methods & RKHS Classification",
+        "Generalization Bounds & PAC Foundations",
+        "Transductive & Privileged-Information Learning"
+      ],
+      "domains_count": 6,
+      "is_soviet": true,
+      "oa_fragmented": false,
+      "sfi_balanced": 94.9,
+      "sfi_priority": 95.0,
+      "sfi_citation": 94.4,
+      "oa_landmark_top": 75358,
+      "oa_landmark_sum3": 114499,
+      "oa_cites_used": 114499,
+      "landmark": {
+        "oa_work_id": "W4239510810",
+        "title": "Support-Vector Networks",
+        "year": 1995,
+        "cited_by_count": 75358,
+        "doi": "10.1007/bf00994018",
+        "oa_url": "https://openalex.org/W4239510810"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W4239510810",
+          "title": "Support-Vector Networks",
+          "year": 1995,
+          "cited_by_count": 75358,
+          "doi": "10.1007/bf00994018",
+          "oa_url": "https://openalex.org/W4239510810"
+        },
+        {
+          "oa_work_id": "W2156909104",
+          "title": "The Nature of Statistical Learning Theory",
+          "year": 1995,
+          "cited_by_count": 35055,
+          "doi": "10.1007/978-1-4757-2440-0",
+          "oa_url": "https://openalex.org/W2156909104"
+        },
+        {
+          "oa_work_id": "W4238284510",
+          "title": "On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities",
+          "year": 1971,
+          "cited_by_count": 4086,
+          "doi": "10.1137/1116025",
+          "oa_url": "https://openalex.org/W4238284510"
+        }
+      ],
+      "db_works": 39,
+      "db_students": 2,
+      "oa_author_cites": 233675,
+      "oa_author_h": 69,
+      "oa_author_works": 154,
+      "oa_author_id": "A5062753972"
+    },
+    "chervonenkis": {
+      "first_year": 1964,
+      "lead_years": 28,
+      "domains": [
+        "VC Dimension & Growth Functions",
+        "Uniform Convergence of Empirical Processes",
+        "Generalized Portrait / Linear Margin Theory",
+        "Glivenko-Cantelli Classes",
+        "Statistical Learning Complexity Bounds"
+      ],
+      "domains_count": 5,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 82.2,
+      "sfi_priority": 85.0,
+      "sfi_citation": 76.6,
+      "oa_landmark_top": 4086,
+      "oa_landmark_sum3": 4086,
+      "oa_cites_used": 4086,
+      "landmark": {
+        "oa_work_id": "W4238284510",
+        "title": "On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities",
+        "year": 1971,
+        "cited_by_count": 4086,
+        "doi": "10.1137/1116025",
+        "oa_url": "https://openalex.org/W4238284510"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W4238284510",
+          "title": "On the Uniform Convergence of Relative Frequencies of Events to Their Probabilities",
+          "year": 1971,
+          "cited_by_count": 4086,
+          "doi": "10.1137/1116025",
+          "oa_url": "https://openalex.org/W4238284510"
+        }
+      ],
+      "db_works": 24,
+      "db_students": 0,
+      "oa_author_cites": 6176,
+      "oa_author_h": 12,
+      "oa_author_works": 24,
+      "oa_author_id": "A5003007752"
+    },
+    "polyak": {
+      "first_year": 1964,
+      "lead_years": 22,
+      "domains": [
+        "Heavy-Ball Momentum Optimization (1964)",
+        "Polyak-Lojasiewicz (PL) Gradient Condition (1963)",
+        "Polyak-Ruppert Iterate Averaging (1992)",
+        "Subgradient Methods for Non-Smooth Optimization",
+        "Robust Control & Ellipsoid Methods"
+      ],
+      "domains_count": 5,
+      "is_soviet": true,
+      "oa_fragmented": false,
+      "sfi_balanced": 82.6,
+      "sfi_priority": 84.3,
+      "sfi_citation": 79.3,
+      "oa_landmark_top": 4619,
+      "oa_landmark_sum3": 7424,
+      "oa_cites_used": 7424,
+      "landmark": {
+        "oa_work_id": "W1988720110",
+        "title": "Some methods of speeding up the convergence of iteration methods",
+        "year": 1964,
+        "cited_by_count": 4619,
+        "doi": "10.1016/0041-5553(64)90137-5",
+        "oa_url": "https://openalex.org/W1988720110"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W1988720110",
+          "title": "Some methods of speeding up the convergence of iteration methods",
+          "year": 1964,
+          "cited_by_count": 4619,
+          "doi": "10.1016/0041-5553(64)90137-5",
+          "oa_url": "https://openalex.org/W1988720110"
+        },
+        {
+          "oa_work_id": "W2086161653",
+          "title": "Acceleration of Stochastic Approximation by Averaging",
+          "year": 1992,
+          "cited_by_count": 2805,
+          "doi": "10.1137/0330046",
+          "oa_url": "https://openalex.org/W2086161653"
+        }
+      ],
+      "db_works": 20,
+      "db_students": 4,
+      "oa_author_cites": 17088,
+      "oa_author_h": 39,
+      "oa_author_works": 167,
+      "oa_author_id": "A5032697658"
+    },
+    "ivakhnenko": {
+      "first_year": 1962,
+      "lead_years": 24,
+      "domains": [
+        "Deep Multilayer Neural Networks / GMDH (1965-71)",
+        "Positive-Feedback Pattern Denoising / Alpha (1962)",
+        "Inductive Self-Organizing Model Selection",
+        "Polynomial Neural Architectures",
+        "Cybernetic Forecasting Systems"
+      ],
+      "domains_count": 5,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 80.8,
+      "sfi_priority": 83.8,
+      "sfi_citation": 74.3,
+      "oa_landmark_top": 1951,
+      "oa_landmark_sum3": 1951,
+      "oa_cites_used": 1951,
+      "landmark": {
+        "oa_work_id": "W2150913357",
+        "title": "Polynomial Theory of Complex Systems",
+        "year": 1971,
+        "cited_by_count": 1951,
+        "doi": "10.1109/tsmc.1971.4308320",
+        "oa_url": "https://openalex.org/W2150913357"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2150913357",
+          "title": "Polynomial Theory of Complex Systems",
+          "year": 1971,
+          "cited_by_count": 1951,
+          "doi": "10.1109/tsmc.1971.4308320",
+          "oa_url": "https://openalex.org/W2150913357"
+        }
+      ],
+      "db_works": 24,
+      "db_students": 1,
+      "oa_author_cites": 3180,
+      "oa_author_h": 12,
+      "oa_author_works": 94,
+      "oa_author_id": "A5068850773"
+    },
+    "nesterov": {
+      "first_year": 1983,
+      "lead_years": 20,
+      "domains": [
+        "Optimal O(1/k^2) Accelerated Gradient (1983)",
+        "Self-Concordant Interior-Point Polynomial Methods",
+        "Smooth Approximation of Non-Smooth Convex Loss",
+        "Cubic-Regularized Second-Order Optimization",
+        "Universal & Stochastic Convex Optimization"
+      ],
+      "domains_count": 5,
+      "is_soviet": true,
+      "oa_fragmented": false,
+      "sfi_balanced": 82.1,
+      "sfi_priority": 83.7,
+      "sfi_citation": 78.8,
+      "oa_landmark_top": 3226,
+      "oa_landmark_sum3": 6319,
+      "oa_cites_used": 6319,
+      "landmark": {
+        "oa_work_id": "W2124541940",
+        "title": "Introductory Lectures on Convex Optimization",
+        "year": 2004,
+        "cited_by_count": 3226,
+        "doi": "10.1007/978-1-4419-8853-9",
+        "oa_url": "https://openalex.org/W2124541940"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2124541940",
+          "title": "Introductory Lectures on Convex Optimization",
+          "year": 2004,
+          "cited_by_count": 3226,
+          "doi": "10.1007/978-1-4419-8853-9",
+          "oa_url": "https://openalex.org/W2124541940"
+        },
+        {
+          "oa_work_id": "W2167732364",
+          "title": "Smooth minimization of non-smooth functions",
+          "year": 2004,
+          "cited_by_count": 3093,
+          "doi": "10.1007/s10107-004-0552-5",
+          "oa_url": "https://openalex.org/W2167732364"
+        }
+      ],
+      "db_works": 16,
+      "db_students": 5,
+      "oa_author_cites": 43052,
+      "oa_author_h": 66,
+      "oa_author_works": 293,
+      "oa_author_id": "A5067792459"
+    },
+    "aizerman": {
+      "first_year": 1964,
+      "lead_years": 28,
+      "domains": [
+        "Kernel Trick / Potential Functions (June 1964)",
+        "Nonlinear Control & Absolute Stability",
+        "Automata & Pattern Recognition Theory",
+        "Mathematical Choice Theory",
+        "Stochastic Approximation in Learning"
+      ],
+      "domains_count": 5,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 83.6,
+      "sfi_priority": 87.1,
+      "sfi_citation": 76.3,
+      "oa_landmark_top": 1834,
+      "oa_landmark_sum3": 1834,
+      "oa_cites_used": 1834,
+      "landmark": {
+        "oa_work_id": "W1526146785",
+        "title": "Theoretical Foundations of the Potential Function Method in Pattern Recognition Learning",
+        "year": 1964,
+        "cited_by_count": 1834,
+        "doi": null,
+        "oa_url": "https://openalex.org/W1526146785"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W1526146785",
+          "title": "Theoretical Foundations of the Potential Function Method in Pattern Recognition Learning",
+          "year": 1964,
+          "cited_by_count": 1834,
+          "doi": null,
+          "oa_url": "https://openalex.org/W1526146785"
+        }
+      ],
+      "db_works": 51,
+      "db_students": 5,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 1,
+      "oa_author_id": null
+    },
+    "brusentsov": {
+      "first_year": 1958,
+      "lead_years": 66,
+      "domains": [
+        "Balanced Ternary Computer Architecture (Setun 1958)",
+        "1.58-Bit Multiplier-Free {-1,0,+1} Arithmetic",
+        "Ternary Logic & Hardware Synthesis",
+        "Structured Dialogue Teaching Systems (Nastavnik)"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 63.5,
+      "sfi_priority": 70.3,
+      "sfi_citation": 50.0,
+      "oa_landmark_top": 47,
+      "oa_landmark_sum3": 47,
+      "oa_cites_used": 47,
+      "landmark": {
+        "oa_work_id": "W2128332469",
+        "title": "Ternary Computers: The Setun and the Setun 70",
+        "year": 2011,
+        "cited_by_count": 47,
+        "doi": "10.1007/978-3-642-22816-2_10",
+        "oa_url": "https://openalex.org/W2128332469"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2128332469",
+          "title": "Ternary Computers: The Setun and the Setun 70",
+          "year": 2011,
+          "cited_by_count": 47,
+          "doi": "10.1007/978-3-642-22816-2_10",
+          "oa_url": "https://openalex.org/W2128332469"
+        }
+      ],
+      "db_works": 0,
+      "db_students": 0,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 1,
+      "oa_author_id": null
+    },
+    "braverman": {
+      "first_year": 1964,
+      "lead_years": 28,
+      "domains": [
+        "Kernel Trick / Potential Functions (May-June 1964)",
+        "Unsupervised Clustering & Structural Grouping",
+        "Feature-Space Metric Learning",
+        "Stochastic Approximation Convergence"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 76.4,
+      "sfi_priority": 79.9,
+      "sfi_citation": 70.7,
+      "oa_landmark_top": 1834,
+      "oa_landmark_sum3": 1834,
+      "oa_cites_used": 1834,
+      "landmark": {
+        "oa_work_id": "W1526146785",
+        "title": "Theoretical Foundations of the Potential Function Method in Pattern Recognition Learning",
+        "year": 1964,
+        "cited_by_count": 1834,
+        "doi": null,
+        "oa_url": "https://openalex.org/W1526146785"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W1526146785",
+          "title": "Theoretical Foundations of the Potential Function Method in Pattern Recognition Learning",
+          "year": 1964,
+          "cited_by_count": 1834,
+          "doi": null,
+          "oa_url": "https://openalex.org/W1526146785"
+        },
+        {
+          "oa_work_id": "W7248911087",
+          "title": "The method of potential functions in the problem of training machines to recognize patterns without a trainer",
+          "year": 1967,
+          "cited_by_count": 0,
+          "doi": null,
+          "oa_url": "https://openalex.org/W7248911087"
+        }
+      ],
+      "db_works": 32,
+      "db_students": 2,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 2,
+      "oa_author_id": null
+    },
+    "rozonoer": {
+      "first_year": 1959,
+      "lead_years": 28,
+      "domains": [
+        "Discrete Pontryagin Adjoint Equations (1959)",
+        "Kernel Trick / Potential Functions (1964)",
+        "Optimal Control & Dynamic Systems",
+        "Random-Matrix & Learning Convergence Theory"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 76.3,
+      "sfi_priority": 79.8,
+      "sfi_citation": 70.7,
+      "oa_landmark_top": 1834,
+      "oa_landmark_sum3": 1835,
+      "oa_cites_used": 1835,
+      "landmark": {
+        "oa_work_id": "W1526146785",
+        "title": "Theoretical Foundations of the Potential Function Method in Pattern Recognition Learning",
+        "year": 1964,
+        "cited_by_count": 1834,
+        "doi": null,
+        "oa_url": "https://openalex.org/W1526146785"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W1526146785",
+          "title": "Theoretical Foundations of the Potential Function Method in Pattern Recognition Learning",
+          "year": 1964,
+          "cited_by_count": 1834,
+          "doi": null,
+          "oa_url": "https://openalex.org/W1526146785"
+        },
+        {
+          "oa_work_id": "W7247892563",
+          "title": "L. S. Pontryagin's maximum principle in the theory of optimal systems. I--III",
+          "year": 1960,
+          "cited_by_count": 1,
+          "doi": null,
+          "oa_url": "https://openalex.org/W7247892563"
+        }
+      ],
+      "db_works": 41,
+      "db_students": 0,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 2,
+      "oa_author_id": null
+    },
+    "zhuravlev": {
+      "first_year": 1977,
+      "lead_years": 20,
+      "domains": [
+        "Algebraic Theory of Classifier Ensembles (1977)",
+        "Test Theory & Feature Selection",
+        "Correct Algebras over Heuristic Algorithms",
+        "Local Algorithms in Discrete Optimization"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 68.4,
+      "sfi_priority": 73.9,
+      "sfi_citation": 57.1,
+      "oa_landmark_top": 61,
+      "oa_landmark_sum3": 61,
+      "oa_cites_used": 61,
+      "landmark": {
+        "oa_work_id": "W4210567103",
+        "title": "Correct algebras over sets of incorrect (Heuristic) algorithms. I",
+        "year": 1977,
+        "cited_by_count": 61,
+        "doi": "10.1007/bf01069539",
+        "oa_url": "https://openalex.org/W4210567103"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W4210567103",
+          "title": "Correct algebras over sets of incorrect (Heuristic) algorithms. I",
+          "year": 1977,
+          "cited_by_count": 61,
+          "doi": "10.1007/bf01069539",
+          "oa_url": "https://openalex.org/W4210567103"
+        },
+        {
+          "oa_work_id": "W1983967912",
+          "title": "?ALFA,? a computer user's interface for integrating data bases of automatic control systems",
+          "year": 1981,
+          "cited_by_count": 0,
+          "doi": "10.1007/bf01069054",
+          "oa_url": "https://openalex.org/W1983967912"
+        }
+      ],
+      "db_works": 21,
+      "db_students": 3,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 2,
+      "oa_author_id": null
+    },
+    "galushkin": {
+      "first_year": 1973,
+      "lead_years": 13,
+      "domains": [
+        "Multilayer Neural Synthesis & Backprop (1973-74)",
+        "Closed-Loop Adaptive Network Training",
+        "Dedicated Neurocomputer Architectures",
+        "Statistical Pattern Recognition Networks"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 61.8,
+      "sfi_priority": 65.7,
+      "sfi_citation": 53.1,
+      "oa_landmark_top": 91,
+      "oa_landmark_sum3": 91,
+      "oa_cites_used": 91,
+      "landmark": {
+        "oa_work_id": "W4248640898",
+        "title": "Neural Networks Theory",
+        "year": 2007,
+        "cited_by_count": 91,
+        "doi": "10.1007/978-3-540-48125-6",
+        "oa_url": "https://openalex.org/W4248640898"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W4248640898",
+          "title": "Neural Networks Theory",
+          "year": 2007,
+          "cited_by_count": 91,
+          "doi": "10.1007/978-3-540-48125-6",
+          "oa_url": "https://openalex.org/W4248640898"
+        }
+      ],
+      "db_works": 10,
+      "db_students": 0,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 1,
+      "oa_author_id": null
+    },
+    "mockus": {
+      "first_year": 1974,
+      "lead_years": 24,
+      "domains": [
+        "Bayesian Global Optimization (1974-75)",
+        "Expected Improvement Acquisition Theory",
+        "Stochastic Multi-Extremal Search",
+        "Optimal Stopping in Black-Box Optimization"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 67.6,
+      "sfi_priority": 70.7,
+      "sfi_citation": 62.7,
+      "oa_landmark_top": 1273,
+      "oa_landmark_sum3": 1842,
+      "oa_cites_used": 1842,
+      "landmark": {
+        "oa_work_id": "W1529817821",
+        "title": "On Bayesian Methods for Seeking the Extremum",
+        "year": 1975,
+        "cited_by_count": 1273,
+        "doi": "10.1007/978-3-662-38527-2_55",
+        "oa_url": "https://openalex.org/W1529817821"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W1529817821",
+          "title": "On Bayesian Methods for Seeking the Extremum",
+          "year": 1975,
+          "cited_by_count": 1273,
+          "doi": "10.1007/978-3-662-38527-2_55",
+          "oa_url": "https://openalex.org/W1529817821"
+        },
+        {
+          "oa_work_id": "W4236876623",
+          "title": "Bayesian Approach to Global Optimization: Theory and Applications",
+          "year": 1989,
+          "cited_by_count": 569,
+          "doi": "10.1007/978-94-009-0909-0",
+          "oa_url": "https://openalex.org/W4236876623"
+        }
+      ],
+      "db_works": 1,
+      "db_students": 0,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 2,
+      "oa_author_id": null
+    },
+    "glushkov": {
+      "first_year": 1961,
+      "lead_years": 20,
+      "domains": [
+        "Abstract Theory of Digital Automata (1961)",
+        "Hardware Symbolic Computer Algebra (MIR 1965)",
+        "Macro-Pipeline & Non-von-Neumann Architecture",
+        "Cybernetic Systems & Automated Theorem Proving"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 71.1,
+      "sfi_priority": 74.7,
+      "sfi_citation": 64.3,
+      "oa_landmark_top": 534,
+      "oa_landmark_sum3": 534,
+      "oa_cites_used": 534,
+      "landmark": {
+        "oa_work_id": "W2077450865",
+        "title": "THE ABSTRACT THEORY OF AUTOMATA",
+        "year": 1961,
+        "cited_by_count": 534,
+        "doi": "10.1070/rm1961v016n05abeh004112",
+        "oa_url": "https://openalex.org/W2077450865"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2077450865",
+          "title": "THE ABSTRACT THEORY OF AUTOMATA",
+          "year": 1961,
+          "cited_by_count": 534,
+          "doi": "10.1070/rm1961v016n05abeh004112",
+          "oa_url": "https://openalex.org/W2077450865"
+        }
+      ],
+      "db_works": 1,
+      "db_students": 7,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 1,
+      "oa_author_id": null
+    },
+    "tsypkin": {
+      "first_year": 1966,
+      "lead_years": 18,
+      "domains": [
+        "Unified Stochastic Approximation & Learning (1966)",
+        "Adaptive Control & System Identification",
+        "Relay & Sampled-Data Nonlinear Systems",
+        "Optimal Recursive Estimation under Noise"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 71.9,
+      "sfi_priority": 76.2,
+      "sfi_citation": 63.1,
+      "oa_landmark_top": 145,
+      "oa_landmark_sum3": 170,
+      "oa_cites_used": 170,
+      "landmark": {
+        "oa_work_id": "W4206670532",
+        "title": "Adaptation and Learning in Automatic Systems",
+        "year": 1971,
+        "cited_by_count": 145,
+        "doi": "10.1016/s0076-5392(08)x6155-7",
+        "oa_url": "https://openalex.org/W4206670532"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W4206670532",
+          "title": "Adaptation and Learning in Automatic Systems",
+          "year": 1971,
+          "cited_by_count": 145,
+          "doi": "10.1016/s0076-5392(08)x6155-7",
+          "oa_url": "https://openalex.org/W4206670532"
+        },
+        {
+          "oa_work_id": "W1975113431",
+          "title": "Foundations of the Theory of Learning Systems",
+          "year": 1973,
+          "cited_by_count": 25,
+          "doi": "10.1016/s0076-5392(08)x6110-7",
+          "oa_url": "https://openalex.org/W1975113431"
+        }
+      ],
+      "db_works": 101,
+      "db_students": 7,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 2,
+      "oa_author_id": null
+    },
+    "adelson_velsky": {
+      "first_year": 1962,
+      "lead_years": 12,
+      "domains": [
+        "Self-Balancing Binary Search Trees / AVL (1962)",
+        "64-Bit Bitboard & Heuristic Game Search (Kaissa 1974)",
+        "Probabilistic Alpha-Beta Tree Pruning",
+        "Graph Algorithms & Discrete AI Search"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 60.4,
+      "sfi_priority": 62.5,
+      "sfi_citation": 55.8,
+      "oa_landmark_top": 507,
+      "oa_landmark_sum3": 567,
+      "oa_cites_used": 567,
+      "landmark": {
+        "oa_work_id": "W172574161",
+        "title": "AN ALGORITHM FOR THE ORGANIZATION OF INFORMATION",
+        "year": 1963,
+        "cited_by_count": 507,
+        "doi": null,
+        "oa_url": "https://openalex.org/W172574161"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W172574161",
+          "title": "AN ALGORITHM FOR THE ORGANIZATION OF INFORMATION",
+          "year": 1963,
+          "cited_by_count": 507,
+          "doi": null,
+          "oa_url": "https://openalex.org/W172574161"
+        },
+        {
+          "oa_work_id": "W2047008100",
+          "title": "Some methods of controlling the tree search in chess programs",
+          "year": 1975,
+          "cited_by_count": 60,
+          "doi": "10.1016/0004-3702(75)90021-1",
+          "oa_url": "https://openalex.org/W2047008100"
+        }
+      ],
+      "db_works": 2,
+      "db_students": 0,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 2,
+      "oa_author_id": null
+    },
+    "krasulina": {
+      "first_year": 1969,
+      "lead_years": 13,
+      "domains": [
+        "Online Stochastic PCA / Eigenvalue Extraction (1969)",
+        "Stochastic Approximation Convergence Theory",
+        "Robbins-Monro Subspace Dynamics",
+        "Streaming Matrix Eigenvector Estimation"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 64.2,
+      "sfi_priority": 68.6,
+      "sfi_citation": 54.3,
+      "oa_landmark_top": 50,
+      "oa_landmark_sum3": 50,
+      "oa_cites_used": 50,
+      "landmark": {
+        "oa_work_id": "W2063588877",
+        "title": "The method of stochastic approximation for the determination of the least eigenvalue of a symmetrical matrix",
+        "year": 1969,
+        "cited_by_count": 50,
+        "doi": "10.1016/0041-5553(69)90135-9",
+        "oa_url": "https://openalex.org/W2063588877"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2063588877",
+          "title": "The method of stochastic approximation for the determination of the least eigenvalue of a symmetrical matrix",
+          "year": 1969,
+          "cited_by_count": 50,
+          "doi": "10.1016/0041-5553(69)90135-9",
+          "oa_url": "https://openalex.org/W2063588877"
+        }
+      ],
+      "db_works": 31,
+      "db_students": 0,
+      "oa_author_cites": 77,
+      "oa_author_h": 4,
+      "oa_author_works": 50,
+      "oa_author_id": "A5030723050"
+    },
+    "kussul": {
+      "first_year": 1988,
+      "lead_years": 15,
+      "domains": [
+        "Associative-Projective Hardware Neurocomputers (1988)",
+        "Vector Symbolic Architectures / Hyperdimensional Computing",
+        "Sparse Binary Distributed Representations",
+        "Micro-Manufacturing & Neuromorphic Vision"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 66.9,
+      "sfi_priority": 70.8,
+      "sfi_citation": 58.8,
+      "oa_landmark_top": 146,
+      "oa_landmark_sum3": 158,
+      "oa_cites_used": 158,
+      "landmark": {
+        "oa_work_id": "W2167876429",
+        "title": "Binding and Normalization of Binary Sparse Distributed Representations by Context-Dependent Thinning",
+        "year": 2001,
+        "cited_by_count": 146,
+        "doi": "10.1162/089976601300014592",
+        "oa_url": "https://openalex.org/W2167876429"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2167876429",
+          "title": "Binding and Normalization of Binary Sparse Distributed Representations by Context-Dependent Thinning",
+          "year": 2001,
+          "cited_by_count": 146,
+          "doi": "10.1162/089976601300014592",
+          "oa_url": "https://openalex.org/W2167876429"
+        },
+        {
+          "oa_work_id": "W1971491951",
+          "title": "Separating shape and pose variations",
+          "year": 2004,
+          "cited_by_count": 12,
+          "doi": "10.1016/j.imavis.2004.02.002",
+          "oa_url": "https://openalex.org/W1971491951"
+        }
+      ],
+      "db_works": 11,
+      "db_students": 1,
+      "oa_author_cites": 1727,
+      "oa_author_h": 19,
+      "oa_author_works": 143,
+      "oa_author_id": "A5070353517"
+    },
+    "bongard": {
+      "first_year": 1967,
+      "lead_years": 20,
+      "domains": [
+        "Bongard Visual Concept-Reasoning Benchmarks (1967)",
+        "Kora Combinatorial Feature-Discovery Algorithm",
+        "Inductive Visual Pattern Recognition",
+        "Biophysics of Color Vision & Perception"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": true,
+      "sfi_balanced": 61.7,
+      "sfi_priority": 68.0,
+      "sfi_citation": 48.3,
+      "oa_landmark_top": 7,
+      "oa_landmark_sum3": 22,
+      "oa_cites_used": 22,
+      "landmark": {
+        "oa_work_id": "W2411347343",
+        "title": "Colorimetry on animals (1967/1970 Pattern Recognition monograph unindexed in OpenAlex)",
+        "year": 1955,
+        "cited_by_count": 7,
+        "doi": null,
+        "oa_url": "https://openalex.org/A5067577265"
+      },
+      "landmarks_top3": [],
+      "db_works": 3,
+      "db_students": 0,
+      "oa_author_cites": null,
+      "oa_author_h": null,
+      "oa_author_works": 0,
+      "oa_author_id": null
+    },
+    "raudys": {
+      "first_year": 1973,
+      "lead_years": 18,
+      "domains": [
+        "Small-Sample High-Dimensional p/n Learning Theory",
+        "Regularized Covariance & Classifier Variance Bounds",
+        "Neural Network Weight Initialization & Regularization",
+        "Statistical Pattern Recognition Asymptotics"
+      ],
+      "domains_count": 4,
+      "is_soviet": true,
+      "oa_fragmented": false,
+      "sfi_balanced": 69.9,
+      "sfi_priority": 72.3,
+      "sfi_citation": 65.8,
+      "oa_landmark_top": 1612,
+      "oa_landmark_sum3": 1612,
+      "oa_cites_used": 1612,
+      "landmark": {
+        "oa_work_id": "W2002645541",
+        "title": "Small sample size effects in statistical pattern recognition: recommendations for practitioners",
+        "year": 1991,
+        "cited_by_count": 1612,
+        "doi": "10.1109/34.75512",
+        "oa_url": "https://openalex.org/W2002645541"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2002645541",
+          "title": "Small sample size effects in statistical pattern recognition: recommendations for practitioners",
+          "year": 1991,
+          "cited_by_count": 1612,
+          "doi": "10.1109/34.75512",
+          "oa_url": "https://openalex.org/W2002645541"
+        }
+      ],
+      "db_works": 1,
+      "db_students": 0,
+      "oa_author_cites": 3539,
+      "oa_author_h": 24,
+      "oa_author_works": 115,
+      "oa_author_id": "A5113662180"
+    },
+    "hinton": {
+      "first_year": 1985,
+      "lead_years": 5,
+      "domains": [
+        "Distributed Representations & Backprop Popularization (1986)",
+        "Boltzmann Machines & Energy-Based Models (1985)",
+        "Contrastive Divergence & Deep Belief Pretraining (2002-06)",
+        "Dropout Regularization & AlexNet Scaling (2012)",
+        "Capsule & Forward-Forward Representations"
+      ],
+      "domains_count": 5,
+      "is_soviet": false,
+      "oa_fragmented": false,
+      "sfi_balanced": 72.9,
+      "sfi_priority": 68.3,
+      "sfi_citation": 81.6,
+      "oa_landmark_top": 94549,
+      "oa_landmark_sum3": 136515,
+      "oa_cites_used": 136515,
+      "landmark": {
+        "oa_work_id": "W2163605009",
+        "title": "ImageNet classification with deep convolutional neural networks",
+        "year": 2017,
+        "cited_by_count": 94549,
+        "doi": "10.1145/3065386",
+        "oa_url": "https://openalex.org/W2163605009"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2163605009",
+          "title": "ImageNet classification with deep convolutional neural networks",
+          "year": 2017,
+          "cited_by_count": 94549,
+          "doi": "10.1145/3065386",
+          "oa_url": "https://openalex.org/W2163605009"
+        },
+        {
+          "oa_work_id": "W1498436455",
+          "title": "Learning representations by back-propagating errors",
+          "year": 1986,
+          "cited_by_count": 41966,
+          "doi": "10.1038/323533a0",
+          "oa_url": "https://openalex.org/W1498436455"
+        }
+      ],
+      "db_works": 1,
+      "db_students": 0,
+      "oa_author_cites": 696221,
+      "oa_author_h": 159,
+      "oa_author_works": 496,
+      "oa_author_id": "A5108093963"
+    },
+    "bengio": {
+      "first_year": 2003,
+      "lead_years": 10,
+      "domains": [
+        "Neural Probabilistic Language Models (2003)",
+        "Attention Mechanism for Seq2Seq (2014)",
+        "Deep Unsupervised Autoencoder Pretraining (2006)",
+        "Vanishing-Gradient Analysis in Recurrent Nets (1994)",
+        "Generative Flow Networks & Representation Learning"
+      ],
+      "domains_count": 5,
+      "is_soviet": false,
+      "oa_fragmented": false,
+      "sfi_balanced": 81.7,
+      "sfi_priority": 78.7,
+      "sfi_citation": 87.9,
+      "oa_landmark_top": 113506,
+      "oa_landmark_sum3": 152691,
+      "oa_cites_used": 152691,
+      "landmark": {
+        "oa_work_id": "W2919115771",
+        "title": "Deep learning",
+        "year": 2015,
+        "cited_by_count": 113506,
+        "doi": "10.1038/nature14539",
+        "oa_url": "https://openalex.org/W2919115771"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2919115771",
+          "title": "Deep learning",
+          "year": 2015,
+          "cited_by_count": 113506,
+          "doi": "10.1038/nature14539",
+          "oa_url": "https://openalex.org/W2919115771"
+        },
+        {
+          "oa_work_id": "W2133564696",
+          "title": "Neural Machine Translation by Jointly Learning to Align and Translate",
+          "year": 2014,
+          "cited_by_count": 33873,
+          "doi": "10.48550/arxiv.1409.0473",
+          "oa_url": "https://openalex.org/W2133564696"
+        },
+        {
+          "oa_work_id": "W2998704965",
+          "title": "A neural probabilistic language model",
+          "year": 2003,
+          "cited_by_count": 5312,
+          "doi": null,
+          "oa_url": "https://openalex.org/W2998704965"
+        }
+      ],
+      "db_works": 0,
+      "db_students": 0,
+      "oa_author_cites": 770501,
+      "oa_author_h": 239,
+      "oa_author_works": 1383,
+      "oa_author_id": "A5086198262"
+    },
+    "lecun": {
+      "first_year": 1989,
+      "lead_years": 6,
+      "domains": [
+        "End-to-End Backprop Convolutional Networks (1989)",
+        "Document Recognition & LeNet-5 Architecture (1998)",
+        "Energy-Based Learning Frameworks",
+        "Self-Supervised Joint-Embedding Vision (JEPA)"
+      ],
+      "domains_count": 4,
+      "is_soviet": false,
+      "oa_fragmented": false,
+      "sfi_balanced": 68.3,
+      "sfi_priority": 64.4,
+      "sfi_citation": 77.0,
+      "oa_landmark_top": 75558,
+      "oa_landmark_sum3": 91145,
+      "oa_cites_used": 91145,
+      "landmark": {
+        "oa_work_id": "W2112796928",
+        "title": "Gradient-based learning applied to document recognition",
+        "year": 1998,
+        "cited_by_count": 75558,
+        "doi": "10.1109/5.726791",
+        "oa_url": "https://openalex.org/W2112796928"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2112796928",
+          "title": "Gradient-based learning applied to document recognition",
+          "year": 1998,
+          "cited_by_count": 75558,
+          "doi": "10.1109/5.726791",
+          "oa_url": "https://openalex.org/W2112796928"
+        },
+        {
+          "oa_work_id": "W2147800946",
+          "title": "Backpropagation Applied to Handwritten Zip Code Recognition",
+          "year": 1989,
+          "cited_by_count": 15587,
+          "doi": "10.1162/neco.1989.1.4.541",
+          "oa_url": "https://openalex.org/W2147800946"
+        }
+      ],
+      "db_works": 0,
+      "db_students": 0,
+      "oa_author_cites": 376545,
+      "oa_author_h": 162,
+      "oa_author_works": 524,
+      "oa_author_id": "A5001226970"
+    },
+    "schmidhuber": {
+      "first_year": 1997,
+      "lead_years": 15,
+      "domains": [
+        "Long Short-Term Memory / Gated Recurrence (1997)",
+        "Highway Networks / Residual Gating (2015)",
+        "Meta-Learning & Fast-Weight Programmers (1992)",
+        "Algorithmic Compression & Artificial Curiosity"
+      ],
+      "domains_count": 4,
+      "is_soviet": false,
+      "oa_fragmented": false,
+      "sfi_balanced": 77.6,
+      "sfi_priority": 75.8,
+      "sfi_citation": 83.6,
+      "oa_landmark_top": 137719,
+      "oa_landmark_sum3": 137719,
+      "oa_cites_used": 137719,
+      "landmark": {
+        "oa_work_id": "W2064675550",
+        "title": "Long Short-Term Memory",
+        "year": 1997,
+        "cited_by_count": 137719,
+        "doi": "10.1162/neco.1997.9.8.1735",
+        "oa_url": "https://openalex.org/W2064675550"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W2064675550",
+          "title": "Long Short-Term Memory",
+          "year": 1997,
+          "cited_by_count": 137719,
+          "doi": "10.1162/neco.1997.9.8.1735",
+          "oa_url": "https://openalex.org/W2064675550"
+        }
+      ],
+      "db_works": 1,
+      "db_students": 0,
+      "oa_author_cites": 260959,
+      "oa_author_h": 115,
+      "oa_author_works": 609,
+      "oa_author_id": "A5071172037"
+    },
+    "fukushima": {
+      "first_year": 1980,
+      "lead_years": 9,
+      "domains": [
+        "Convolutional Shared-Weight S-Cells (Neocognitron 1980)",
+        "Spatial Pooling & Shift-Invariant C-Cells (1980)",
+        "Hierarchical Deep Visual Feature Extraction",
+        "Top-Down Feedback Occluded-Pattern Recognition (1986)"
+      ],
+      "domains_count": 4,
+      "is_soviet": false,
+      "oa_fragmented": false,
+      "sfi_balanced": 66.1,
+      "sfi_priority": 65.4,
+      "sfi_citation": 68.2,
+      "oa_landmark_top": 7707,
+      "oa_landmark_sum3": 7707,
+      "oa_cites_used": 7707,
+      "landmark": {
+        "oa_work_id": "W613766092",
+        "title": "Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position",
+        "year": 1980,
+        "cited_by_count": 7707,
+        "doi": "10.1007/bf00344251",
+        "oa_url": "https://openalex.org/W613766092"
+      },
+      "landmarks_top3": [
+        {
+          "oa_work_id": "W613766092",
+          "title": "Neocognitron: A self-organizing neural network model for a mechanism of pattern recognition unaffected by shift in position",
+          "year": 1980,
+          "cited_by_count": 7707,
+          "doi": "10.1007/bf00344251",
+          "oa_url": "https://openalex.org/W613766092"
+        }
+      ],
+      "db_works": 0,
+      "db_students": 0,
+      "oa_author_cites": 16883,
+      "oa_author_h": 28,
+      "oa_author_works": 173,
+      "oa_author_id": "A5087391146"
+    }
+  }
+}
