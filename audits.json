@@ -1,0 +1,258 @@
+{
+  "schema_version": "1.0",
+  "generated_at": "2026-12-18",
+  "project": "The Hidden History of Soviet AI",
+  "author": {
+    "name": "Valery Manokhin, PhD, MBA, CQF",
+    "url": "https://valeriy.ai"
+  },
+  "publisher": "Northern Star Academic Press",
+  "endpoints": {
+    "open_web_book": "https://hiddensovietai.com/book",
+    "full_book_markdown": "https://hiddensovietai.com/book.md",
+    "bibtex": "https://hiddensovietai.com/citation.bib",
+    "llms_txt": "https://hiddensovietai.com/llms.txt",
+    "zenodo_paper": "https://zenodo.org/records/25420505",
+    "zenodo_doi": "https://doi.org/10.5281/zenodo.25420505",
+    "github_repo": "https://github.com/valeman/hiddensovietai"
+  },
+  "audits": [
+    {
+      "id": "what-did-the-west-know-cia-1964",
+      "title": "What Did the West Know? Declassified 1964 CIA Report (OSI-SR/64-37) & US JPRS Translations vs. Western AI Citations",
+      "url": "https://hiddensovietai.com/what-did-the-west-know",
+      "soviet_pioneer": "Glushkov (39x), Kovalevsky (14x), Kolmogorov (14x), Braverman (11x), Lyapunov (11x), Ivakhnenko (9x), Bongard (8x), Aizerman, Nadaraya, Stratonovich, Girsanov",
+      "primary_source": "CIA OSI-SR/64-37 (8 Sept 1964, cut-off 1 May 1964, C06731721, declassified 2018); US Dept. of Commerce JPRS 37,803 (23 Sept 1966, $6.00); USAF FTD-TT-62-75 (30 Mar 1962)",
+      "key_finding": "US intelligence judged in 1964 that Soviet progress in machine search, pattern recognition, and learning \"compares favorably with US advances\" based on Soviet open literature—and US federal agencies sold English translations cover-to-cover while Western AI papers cited those pioneers zero times."
+    },
+    {
+      "id": "transformers-nadaraya-1964",
+      "title": "Who Invented Transformers? Elizbar Nadaraya (Tbilisi, 1964) & 14-Paper Verbatim Audit",
+      "url": "https://hiddensovietai.com/nadaraya-transformer-math",
+      "soviet_pioneer": "Elizbar Nadaraya (Tbilisi State Univ., 1964) & Mark Aizerman et al. (Moscow IPU, 1964)",
+      "primary_source": "Teoriya Veroyatnostei i ee Primeneniya, 1964, 9(1):157-159",
+      "western_papers_audited": 14,
+      "citations_to_soviet_pioneer": 0,
+      "numerical_verification": "Scaled dot-product softmax attention on L2-normalized keys matches Nadaraya (1964) Gaussian kernel estimator to 8.33e-17 (machine epsilon).",
+      "key_finding": "0 of 14 foundational attention papers (2013-2021: Graves, Bahdanau-Bengio, Sukhbaatar, Luong, Vinyals, Snell, Vaswani/Google, GAT, Non-local NNs, ANP, Tsai-Salakhutdinov CMU, Linear Transformers, Ramsauer-Hochreiter, Performers) cited Nadaraya (1964) or Aizerman (1964)."
+    },
+    {
+      "id": "reinforcement-learning-pavlov-yakubovich",
+      "title": "Who Invented Reinforcement Learning? Pavlov (1927), Yakubovich's 1968 Grasshopper & 548-Page Sutton-Barto Audit",
+      "url": "https://hiddensovietai.com/who-invented-reinforcement-learning",
+      "soviet_pioneer": "I. P. Pavlov (1927), P. K. Anokhin (1935), A. A. Feldbaum (1960), M. L. Tsetlin (1961), V. I. Varshavsky & I. P. Vorontsova (1963), Ya. Z. Tsypkin (1968), V. A. Yakubovich (1968-72), V. G. Sragovich (1976/81), E. B. Dynkin & A. A. Yushkevich (1975/79)",
+      "primary_source": "Pavlov (Oxford 1927, podkreplenie -> reinforcement); Yakubovich (Doklady AN SSSR 1968, 1969; IFAC Paris 1972); Varshavsky & Vorontsova (Avtomatika i Telemekhanika 1963)",
+      "pages_scanned_verbatim": 548,
+      "audited_text": "Sutton & Barto, Reinforcement Learning: An Introduction (2nd ed., 2020)",
+      "zero_citation_soviet_pillars": [
+        "Anokhin (1935)",
+        "Pontryagin (1956)",
+        "Stratonovich (1959)",
+        "Varshavsky & Vorontsova (1963)",
+        "Tsypkin (1968)",
+        "Yakubovich (1968-72)",
+        "Krasovsky (1960s)",
+        "Sragovich (1976/81)",
+        "Dynkin & Yushkevich (1975/79)"
+      ],
+      "numerical_verification": "Tsetlin L_{8,5} (1961) 100.0% & Varshavsky-Vorontsova (1963) 99.0% vs 91.7% eps-greedy Q-bandit; Yakubovich 1968 Kuznechik Grasshopper converges in 19 failed jumps and re-adapts to physics shock in 8 jumps."
+    },
+    {
+      "id": "gnns-bronstein-welling-audit",
+      "title": "Who Invented Graph Neural Networks? Weisfeiler-Leman (1968), Gromov (1969) & 215-Page Bronstein + Welling Audit",
+      "url": "https://hiddensovietai.com/who-invented-graph-neural-networks",
+      "soviet_pioneer": "Boris Weisfeiler & Andrei Leman (Moscow, 1968), Mikhail Gromov (Leningrad, 1969), Lev Pontryagin (1934), Israel Gelfand, Naum Vilenkin (1965), A. D. Alexandrov, V. A. Kovalevsky (Kiev)",
+      "primary_source": "Nauchno-Tekhnicheskaya Informatsiya, 1968, Ser. 2, No. 9, pp. 12-16",
+      "pages_scanned_verbatim": 215,
+      "audited_texts": [
+        "Bruna et al. (ICLR 2014)",
+        "Cohen & Welling (ICML 2016)",
+        "Kipf & Welling (ICLR 2017)",
+        "Cohen et al. Spherical CNNs (ICLR 2018)",
+        "Bronstein et al. Geometric Deep Learning (2021, 160 pp.)"
+      ],
+      "fair_credit": "Kipf & Welling (2017) explicitly credit Weisfeiler-Leman (10x) & Chebyshev (6x); Bronstein et al. (2021) credit Weisfeiler-Leman (13x) & Gromov (5x).",
+      "zero_citation_soviet_pillars": [
+        "Pontryagin (1934)",
+        "Gelfand",
+        "Vilenkin (1965)",
+        "Alexandrov",
+        "Kovalevsky (Abstract Cell Complexes)",
+        "Nadaraya (1964)",
+        "Kantorovich (1942)",
+        "Vaserstein (1969)",
+        "Kolmogorov (1957)",
+        "Vapnik (1971)"
+      ],
+      "numerical_verification": "1-WL separates Path P6 vs Star S6 in 1 step while assigning identical multiset [1,1,1,1,1,1] to C6 and K3 U K3 (exact MPNN ceiling proved by Xu et al., ICLR 2019)."
+    },
+    {
+      "id": "diffusion-models-107p-audit",
+      "title": "Who Invented Diffusion Models? 107-Page Verbatim Audit of DDPM, Score-SDE & Flow Matching",
+      "url": "https://hiddensovietai.com/who-invented-diffusion-models",
+      "soviet_pioneer": "A. N. Kolmogorov (1931), L. V. Kantorovich (1942), A. V. Skorokhod (Kiev, 1956), I. V. Girsanov (1960), M. S. Pinsker (1960), R. L. Stratonovich (1966), L. N. Vaserstein (1969)",
+      "pages_scanned_verbatim": 107,
+      "audited_texts": [
+        "Sohl-Dickstein et al. (ICML 2015)",
+        "Ho et al. DDPM (NeurIPS 2020)",
+        "Song et al. Score-SDE (ICLR 2021)",
+        "Lipman et al. Flow Matching (ICLR 2023)"
+      ],
+      "zero_citation_soviet_pillars": [
+        "Kantorovich (1942, despite 12 OT mentions)",
+        "Girsanov (1960, despite 152 SDE mentions)",
+        "Skorokhod (1956)",
+        "Stratonovich (1966)",
+        "Pinsker (1960)"
+      ],
+      "numerical_verification": "Girsanov reverse-drift score guidance cuts Vaserstein W1 distance by 63.6% (1.2257 -> 0.4457) in 40 steps."
+    },
+    {
+      "id": "kalman-filter-stratonovich-1959",
+      "title": "Who Really Invented the Kalman Filter? Stratonovich (1959), Kolmogorov (1941), Lyapunov (1892) & Yakubovich (1962)",
+      "url": "https://hiddensovietai.com/who-invented-kalman-filter",
+      "soviet_pioneer": "R. L. Stratonovich (Moscow State Univ., 1959), A. N. Kolmogorov (1941), A. A. Markov (1906), A. M. Lyapunov (1892), V. A. Yakubovich (1962)",
+      "primary_source": "Stratonovich, Radiofizika, 1959, 2(6):892-901",
+      "key_finding": "Kalman (March 1960) cites Wiener [1] and 0x Kolmogorov (1941) or Stratonovich (1959), whose nonlinear Markov filter strictly generalizes Kalman (linear-Gaussian special case).",
+      "numerical_verification": "Linear-Gaussian limit: |Stratonovich(1959) - Kalman(1960)| = 4.44e-16; Nonlinear cubic sensor y=0.35x^3+noise: Stratonovich cuts RMSE by 42.9% (0.3076 vs 0.5390)."
+    },
+    {
+      "id": "kernel-trick-aizerman-1964",
+      "title": "Who Invented the Kernel Trick? Aizerman, Braverman & Rozonoer (Moscow IPU, June 1964)",
+      "url": "https://hiddensovietai.com/who-invented-kernel-trick",
+      "soviet_pioneer": "Mark Aizerman, Emmanuil Braverman & Lev Rozonoer (Moscow IPU, June 1964)",
+      "primary_source": "Avtomatika i Telemekhanika, June 1964, 25(6):917-936",
+      "numerical_verification": "Primal vs dual kernel evaluation matches to 4.44e-16 (28 years before kernel SVMs, 1992)."
+    },
+    {
+      "id": "backpropagation-galushkin-1974",
+      "title": "Who Invented Backpropagation? Alexander Galushkin (Moscow, 1974) & Seppo Linnainmaa (1970)",
+      "url": "https://hiddensovietai.com/who-invented-backpropagation",
+      "soviet_pioneer": "Alexander I. Galushkin (Moscow, 1974)",
+      "primary_source": "Sintez mnogosloinykh sistem raspoznavaniya obrazov (Moscow: Energiya, 1974)",
+      "numerical_verification": "Multilayer gradient descent verified 12 years before Rumelhart, Hinton & Williams (1986)."
+    },
+    {
+      "id": "setun-1958-vs-bitnet",
+      "title": "Setun (1958) vs. 1.58-Bit BitNet LLMs: Nikolay Brusentsov's Balanced-Ternary Computer",
+      "url": "https://hiddensovietai.com/setun-vs-bitnet",
+      "soviet_pioneer": "Nikolay P. Brusentsov & Sergey L. Sobolev (Moscow State Univ., 1958)",
+      "numerical_verification": "50 production balanced-ternary {-1, 0, +1} computers built 66 years before Microsoft BitNet b1.58 (2024)."
+    },
+    {
+      "id": "deep-learning-ivakhnenko-1965",
+      "title": "Who Invented Deep Learning? Alexey Ivakhnenko & Valentin Lapa (Kiev, 1965-1971)",
+      "url": "https://hiddensovietai.com/who-invented-deep-learning",
+      "soviet_pioneer": "Alexey G. Ivakhnenko & Valentin G. Lapa (Institute of Cybernetics, Kiev, 1965-1971)",
+      "numerical_verification": "8-layer polynomial GMDH network (Ivakhnenko 1971) implemented and validated on nonlinear regression benchmarks in Chapter 2 (Listing 2.2)."
+    },
+    {
+      "id": "five-soviet-pillars-sat-vision",
+      "title": "SAT Solvers (Tseitin 1968, Leningrad) & Active Vision (Yarbus 1965, Moscow)",
+      "url": "https://hiddensovietai.com/soviet-roots-of-gnn-sat-diffusion-kalman",
+      "soviet_pioneer": "Grigori S. Tseitin (Leningrad LOMI, 1968) & Alfred L. Yarbus (Moscow IITP, 1965)",
+      "numerical_verification": "Tseitin CNF encoding compresses n=20 XOR chain from 524,288 clauses to 77 clauses (6,808.9x compression)."
+    },
+    {
+      "id": "k-means-ivakhnenko-steinhaus",
+      "title": "Who Invented k-Means & Competitive Learning? Steinhaus (1956), Ivakhnenko (1963/65), US JPRS 37,803 & MacQueen (1967)",
+      "url": "https://hiddensovietai.com/who-invented-k-means",
+      "soviet_pioneer": "A. G. Ivakhnenko & V. G. Lapa (Kiev, 1963/1965), H. Steinhaus (Poland, 1956), M. I. Schlesinger (Kiev, 1965 EM), E. M. Braverman & A. A. Dorofeyuk (Moscow IPU, 1966), Ya. Z. Tsypkin & G. K. Kelmans (Moscow IPU, 1967)",
+      "primary_source": "U.S. JPRS 37,803 (23 Sept 1966, pp. 173-176) translating Ivakhnenko & Lapa (Kiev, 1965); CIA OSI-SR/64-37 (8 Sept 1964, C06731721)",
+      "western_papers_audited": 1,
+      "pages_scanned_verbatim": 17,
+      "audited_text": "J. B. MacQueen (1967), Proc. 5th Berkeley Symposium, Vol. 1, pp. 281-297",
+      "citations_to_soviet_pioneer": 0,
+      "key_finding": "MacQueen (1967) has 0/16 Eastern Bloc or Soviet citations despite Steinhaus (1956), Ivakhnenko (1963/65 online k-means running-average centroid & exponential competitive learning 17 years before Kohonen 1982), and US government translations FTD-TT-62-75 (1962), CIA OSI-SR/64-37 (1964), and JPRS 37,803 (Sept 1966, $6.00)."
+    },
+    {
+      "id": "surrogate-gradients-nas-galushkin-1974",
+      "title": "Who Invented Surrogate Gradients, NAS & Local-Minima Theory? A. I. Galushkin (MIPT, 1974)",
+      "url": "https://hiddensovietai.com/who-invented-surrogate-gradients",
+      "markdown_url": "https://hiddensovietai.com/who-invented-surrogate-gradients.md",
+      "soviet_pioneer": "Alexander I. Galushkin (Moscow / MIPT / MIEM, 1970-1974)",
+      "primary_source": "Sintez mnogosloynykh sistem raspoznavaniya obrazov (Moscow: Energiya, 1974; typeset 28 Feb 1974, signed to press 19 Aug 1974), pp. 89-123, 185, 189, 199-265, 266-292, 360-368",
+      "western_papers_audited": 10,
+      "pages_scanned_verbatim": 260,
+      "verbatim_chars_scanned": 678567,
+      "citations_to_soviet_pioneer": 0,
+      "numerical_verification": "Galushkin p. 185 arctan/Lorentzian kernel matches SpikingJelly ATan bitwise (max_abs_diff = 0.0 in float64 across 20,001 points at B = (pi/2)*alpha); live hard-binary Heaviside MLPs hit 20/20 (100%) on XOR and 97.9% (2L) / 95.4% (3L) on concentric circles.",
+      "key_finding": "0 of 10 landmark Western papers on Surrogate Gradients (Neftci 2019, Zenke 2018, Fang 2021/2023, Bengio 2013, Hubara 2016), NAS (Elsken 2019, Zoph & Le 2017), and Weight Initialization (Glorot 2010, He 2015) cite Galushkin, Soviet, Russian, USSR, or 1974 — despite Galushkin deriving SpikingJelly ATan 47 yrs early, Ch. 8 p. 201 local-minima equivalence 40 yrs before Dauphin (2014), and Ch. 4/9 NAS 43 yrs before Zoph & Le (2017)."
+    },
+    {
+      "id": "information-bottleneck-mi-ivanov",
+      "title": "Who Invented the Information Bottleneck, Continuous Mutual Information & Constrained Regularization?",
+      "url": "https://hiddensovietai.com/who-invented-information-bottleneck",
+      "markdown_url": "https://hiddensovietai.com/who-invented-information-bottleneck.md",
+      "soviet_pioneer": "R. L. Stratonovich (Moscow State Univ., 1965/1975), I. M. Gel'fand & A. M. Yaglom (Moscow, 1957), V. K. Ivanov (Sverdlovsk, 1962/1963), A. N. Tikhonov (Moscow, 1963)",
+      "primary_source": "Stratonovich (Izv. AN SSSR Tekh. Kibern. 1965 No. 5, pp. 3-12; Teoriya informatsii 1975 / Springer 2020); Gel'fand & Yaglom (Uspekhi Mat. Nauk 1957, 12(1):3-52); Ivanov (Dokl. AN SSSR 1962, 145(2):270-272; Mat. Sbornik 1963)",
+      "western_papers_audited": 7,
+      "pages_scanned_verbatim": 93,
+      "verbatim_chars_scanned": 245691,
+      "citations_to_soviet_pioneer": 0,
+      "key_finding": "0 citations to Stratonovich in Tishby (1999) and Shwartz-Ziv & Tishby (2017) (34-yr lead); 0 citations to Gel'fand & Yaglom in MINE (2018, 84x MI) and CPC/InfoNCE (2018) (61-yr lead); 0 citations to Ivanov or Tikhonov in Tibshirani LASSO (1996, 0/20 refs), Krogh & Hertz (1992), and AdamW (2017/19, 156 weight-decay/L2 mentions)."
+    },
+    {
+      "id": "mixture-of-experts-rastrigin-zhuravlev",
+      "title": "Who Invented Mixture of Experts (MoE), Stacking & Algebraic Ensembles?",
+      "url": "https://hiddensovietai.com/who-invented-mixture-of-experts",
+      "markdown_url": "https://hiddensovietai.com/who-invented-mixture-of-experts.md",
+      "soviet_pioneer": "L. A. Rastrigin & R. Kh. Erenshtein (Riga, 1975-1981), Yu. I. Zhuravlev (Moscow / MIPT, 1976-1978), Vl. D. Mazurov (Sverdlovsk, 1971), V. G. Vovk (Moscow State Univ., 1990)",
+      "primary_source": "Rastrigin & Erenshtein (Metod kollektivnogo raspoznavaniya, Moscow: Energoizdat 1981; Riga 1975-78); Zhuravlev (Kibernetika 1977-78; Dokl. AN SSSR 1976); Mazurov (Kibernetika 1971); Vovk (COLT 1990)",
+      "western_papers_audited": 3,
+      "pages_scanned_verbatim": 72,
+      "verbatim_chars_scanned": 228202,
+      "citations_to_soviet_pioneer": 0,
+      "key_finding": "0 mentions of Rastrigin, Erenshtein, Zhuravlev, Mazurov, or Vovk across 72 pages (228,202 chars) of Shazeer et al. (2017 MoE), Fedus et al. (2021 Switch Transformers), and Chen & Guestrin (2016 XGBoost), despite Rastrigin & Erenshtein publishing input-dependent competence-gated ensembles 10-16 yrs before Jacobs-Jordan-Hinton (1991) and Wolpert (1992)."
+    },
+    {
+      "id": "wasserstein-gan-dtw-krasulina",
+      "title": "Who Invented Wasserstein GAN Distance, Dynamic Time Warping & Oja's Streaming PCA?",
+      "url": "https://hiddensovietai.com/who-invented-wasserstein-gan-and-dtw",
+      "markdown_url": "https://hiddensovietai.com/who-invented-wasserstein-gan-and-dtw.md",
+      "soviet_pioneer": "L. N. Vaserstein (Moscow, 1969), L. V. Kantorovich (Leningrad, 1942), T. K. Vintsyuk (Kiev, Jan 1968), V. I. Levenshtein (Moscow, 1965), T. P. Krasulina (Leningrad, 1969/1970)",
+      "primary_source": "Vaserstein (Probl. Peredachi Inf. 1969, 5(3):64-72); Kantorovich (Dokl. AN SSSR 1942); Vintsyuk (Kibernetika Jan-Feb 1968, 4(1):81-88); Krasulina (Zh. Vychisl. Mat. Mat. Fiz. 1969; Avtom. Telemekh. 1970)",
+      "western_papers_audited": 8,
+      "pages_scanned_verbatim": 102,
+      "verbatim_chars_scanned": 280565,
+      "fair_credit": "Oja & Karhunen (1985) explicitly credited Krasulina (1970, BIB8); Balsubramani et al. (2013/2015) restore full side-by-side credit (17x Krasulina vs 21x Oja).",
+      "key_finding": "WGAN (2017) writes Germanized 'Wasserstein' 18x while spelling Vaserstein 0x and citing 0 Kantorovich/Vaserstein papers in References; Sakoe & Chiba (1978) cite Vintsyuk 0/8 (26:1 Crossref gap), while CTC (2006) & Whisper (2022, 51x WER) cite Vintsyuk/Levenshtein 0x; Krasulina (1969/70) preceded Oja (1982) by 12-13 yrs (120:1 Crossref gap; 0 body mentions in Jain 2016 vs 30x Oja)."
+    }
+  ],
+  "license": "© 2026 Valery Manokhin. All rights reserved worldwide, including all translation, adaptation, motion picture, television, documentary, streaming, audio, dramatic, and derivative-work rights. Free to read online strictly for personal and non-commercial research use only. No commercial use, no film, video, audio, or other derivative works, and no republication or redistribution are permitted without prior written permission of the copyright holder. For press, researchers, and other inquiries, reach out at https://valeriy.ai.",
+  "press_and_research_contact": "https://valeriy.ai",
+  "documentaries": [
+    {
+      "id": "LBd7F3oMd4w",
+      "title": "Investigative Documentary (13:44, 10 Acts, Dark Cinema)",
+      "url": "https://youtu.be/LBd7F3oMd4w",
+      "embed_url": "https://www.youtube-nocookie.com/embed/LBd7F3oMd4w",
+      "languages": [
+        "en",
+        "de",
+        "es-419",
+        "fr",
+        "ja",
+        "pt-BR",
+        "ru",
+        "zh-Hans"
+      ]
+    },
+    {
+      "id": "v8bIWi_Wslw",
+      "title": "Full 11-Chapter Feature Documentary (18:09, 13 Acts, Dark Cinema)",
+      "url": "https://youtu.be/v8bIWi_Wslw",
+      "embed_url": "https://www.youtube-nocookie.com/embed/v8bIWi_Wslw",
+      "languages": [
+        "en",
+        "de",
+        "es-419",
+        "fr",
+        "ja",
+        "pt-BR",
+        "ru",
+        "zh-Hans"
+      ]
+    }
+  ]
+}

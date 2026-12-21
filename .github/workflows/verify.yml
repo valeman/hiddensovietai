@@ -1,0 +1,28 @@
+name: Verify 12 Soviet AI Proofs
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Run zero-dependency 1959 BESM-2 AD verification
+        run: python3 besm_autodiff_1959.py
+      - name: Install NumPy
+        run: pip install numpy
+      - name: Run 12 pure-NumPy proofs (E.1-E.12)
+        run: python3 verify_appendix_e.py
+      - name: Validate audits.json schema
+        run: python3 -c "import json; d=json.load(open('audits.json')); assert len(d['audits']) >= 12; print('Audits validated:', len(d['audits']))"

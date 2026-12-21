@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this verification suite or audit ledger, please cite the Zenodo preprint below."
+type: software
+title: "The Hidden History of Soviet AI: Executable Verification Suite and Forensic Citation Audit Ledger"
+authors:
+  - family-names: "Manokhin"
+    given-names: "Valery"
+doi: "10.5281/zenodo.25420505"
+url: "https://hiddensovietai.com"
+repository-code: "https://github.com/valeman/hiddensovietai"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-20"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Manokhin"
+      given-names: "Valery"
+  title: "The Hidden History of Soviet Artificial Intelligence: Seven Verbatim Citation Audits, Declassified Cold War Translations, and a 6-Axis Archival Coverage Framework (1930–1995)"
+  year: 2026
+  month: 12
+  publisher: "Zenodo"
+  doi: "10.5281/zenodo.25420505"
+  url: "https://zenodo.org/records/25420505"
