@@ -14,6 +14,7 @@ Deterministic, zero-dependency Python/NumPy implementations of **16 foundational
 - **92-Dossier Cold War U.S. Intelligence & Translation Vault:** [hiddensovietai.com/what-did-the-west-know](https://hiddensovietai.com/what-did-the-west-know)
 - **Interactive Browser Autodiff Lab (1959 BESM-2 vs. 1970 Linnainmaa):** [hiddensovietai.com/who-invented-backpropagation#besm-vs-linnainmaa-demo](https://hiddensovietai.com/who-invented-backpropagation#besm-vs-linnainmaa-demo)
 - **Interactive 40-Pillar Attribution Rubric:** [hiddensovietai.com/how-much-of-ai-came-from-ussr](https://hiddensovietai.com/how-much-of-ai-came-from-ussr)
+- **Soviet AI DNA Scanner (Web + 100% Offline PDF Mode):** [hiddensovietai.com/soviet-dna-scanner](https://hiddensovietai.com/soviet-dna-scanner)
 
 ---
 
@@ -40,9 +41,13 @@ python3 verify_appendix_e.py
 
 # 4. Extended 4 pure-NumPy proofs (E.13–E.16: Schlesinger EM, Chentsov Fisher-Rao, Ershov Hashing, Stratonovich HMM)
 python3 scripts/verify_em_chentsov_ershov.py
+
+# 5. Offline Soviet AI DNA Scanner (audit any local PDF/TXT/MD/TEX paper or arXiv ID)
+python3 scripts/soviet_dna_scanner.py path/to/paper.pdf
+python3 scripts/soviet_dna_scanner.py --arxiv 2509.19349
 ```
 
-Or click **Open in Colab** above to run all 16 proofs in your browser with zero local setup.
+Or click **Open in Colab** above to run all 16 proofs in your browser with zero local setup, or use the **100% offline browser PDF scanner** at [hiddensovietai.com/soviet-dna-scanner](https://hiddensovietai.com/soviet-dna-scanner).
 
 ---
 
