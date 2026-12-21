@@ -41,6 +41,7 @@ DNA_PILLARS = [
     ("Boolean Circuit / SAT / Logic Synthesis (Lupanov 1958; Glushkov 1961; Tseitin 1968)", r"\b(?:logic synthesis|boolean circuit|SAT solver|CNF|theorem proving|formal verification)\b"),
     ("Recursive Self-Improvement / Program Evolution (Glushkov 1965; Turchin 1970-77)", r"\b(?:self[- ]improv|program evolution|code evolution|recursive self|metasystem|open[- ]ended evolution)\b"),
     ("Conformal / Distribution-Free Uncertainty (Vovk-Gammerman-Shafer 1999; Vapnik-Chervonenkis)", r"\b(?:conformal prediction|distribution[- ]free|exchangeability|coverage guarantee|PAC learning|VC dimension)\b"),
+    ("Collective of Algorithms / MoE / Multi-Agent Routing (Rastrigin-Erenshtein 1975; Zhuravlev 1976; Tsetlin-Varshavsky 1961-73)", r"\b(?:mixture of experts|MoE|collective intelligence|orchestrat\w*|multi[- ]agent|model routing|dynamic routing|ensemble gating|specialist models?)\b"),
 ]
 
 PIONEERS = [
@@ -66,7 +67,7 @@ PIONEERS = [
 ]
 
 HOMONYM_RE = re.compile(
-    r"(Michael\s+S\.?\s+Bernstein|Todor\s+Markov|Kimberly\s+J\.?\s+Schlesinger|Markov\s+decision\s+process|Markov\s+chain|Wasserstein\s+GAN)",
+    r"(Michael\s+S\.?\s+Bernstein|Todor\s+Markov|Kimberly\s+J\.?\s+Schlesinger|J\.?\s*C\.?\s+Bongard|Bongard\s+and\s+Lipson|Markov\s+decision\s+process|Markov\s+chain|Wasserstein\s+GAN|Hidden\s+Markov\s+Model)",
     re.I,
 )
 
