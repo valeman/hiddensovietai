@@ -1,11 +1,11 @@
-# The Hidden History of Soviet AI — 16 Executable Proofs, Open Datasets & Forensic Citation Audits
+# The Hidden History of Soviet AI — 21 Executable Proofs, Open Datasets & Forensic Citation Audits
 
-[![Verify 16 Proofs](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml/badge.svg)](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml)
+[![Verify 21 Proofs](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml/badge.svg)](https://github.com/valeman/hiddensovietai/actions/workflows/verify.yml)
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/valeman/hiddensovietai/blob/main/notebooks/Hidden_Soviet_AI_16_Proofs.ipynb)
 [![DOI](https://img.shields.io/badge/Zenodo-10.5281%2Fzenodo.25420505-blue.svg)](https://doi.org/10.5281/zenodo.25420505)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
-Deterministic, zero-dependency Python/NumPy implementations of **16 foundational Soviet machine learning, optimization, information geometry, and control algorithms (1957–2005)** alongside frozen **open JSON/CSV datasets** (92 Cold War U.S. intelligence/translation dossiers, the 40-pillar AI origin attribution ledger, raw OpenAlex citation audits, and verbatim bibliography ledgers) from:
+Deterministic, zero-dependency Python/NumPy implementations of **21 foundational Soviet machine learning, optimization, information geometry, universal coding, change-point, compressed sensing, and control algorithms (1957–2005)** alongside frozen **open JSON/CSV datasets** (92 Cold War U.S. intelligence/translation dossiers, the 40-pillar AI origin attribution ledger, raw OpenAlex citation audits, and verbatim bibliography ledgers) from:
 
 > **Valery Manokhin (2026).** *The Hidden History of Soviet Artificial Intelligence: Seven Verbatim Citation Audits, Declassified Cold War Translations, and a 6-Axis Archival Coverage Framework (1930–1995).* Zenodo Open-Access Preprint. DOI: [`10.5281/zenodo.25420505`](https://doi.org/10.5281/zenodo.25420505)
 
@@ -24,7 +24,7 @@ Deterministic, zero-dependency Python/NumPy implementations of **16 foundational
 
 ---
 
-## Quick Start (Runs in < 3 Seconds)
+## Quick Start (Runs in < 6 Seconds)
 
 ```bash
 git clone https://github.com/valeman/hiddensovietai.git
@@ -42,16 +42,19 @@ python3 verify_appendix_e.py
 # 4. Extended 4 pure-NumPy proofs (E.13–E.16: Schlesinger EM, Chentsov Fisher-Rao, Ershov Hashing, Stratonovich HMM)
 python3 scripts/verify_em_chentsov_ershov.py
 
-# 5. Offline Soviet AI DNA Scanner (audit any local PDF/TXT/MD/TEX paper or arXiv ID)
+# 5. Wave 4 Goldmines 5 pure-NumPy proofs (E.17–E.21: Khasminskii, Neimark–Strongin, Fitingof–Krichevsky, Darkhovsky, Kashin)
+python3 scripts/verify_wave4_goldmines.py
+
+# 6. Offline Soviet AI DNA Scanner (audit any local PDF/TXT/MD/TEX paper or arXiv ID)
 python3 scripts/soviet_dna_scanner.py path/to/paper.pdf
 python3 scripts/soviet_dna_scanner.py --arxiv 2509.19349
 ```
 
-Or click **Open in Colab** above to run all 16 proofs in your browser with zero local setup, or use the **100% offline browser PDF scanner** at [hiddensovietai.com/soviet-dna-scanner](https://hiddensovietai.com/soviet-dna-scanner).
+Or click **Open in Colab** above to run proofs in your browser with zero local setup, or use the **100% offline browser PDF scanner** at [hiddensovietai.com/soviet-dna-scanner](https://hiddensovietai.com/soviet-dna-scanner).
 
 ---
 
-## 16 Deterministic Verification Proofs (`E.1–E.16`)
+## 21 Deterministic Verification Proofs (`E.1–E.21`)
 
 Every proof uses fixed deterministic seeds and asserts exact algebraic or empirical tolerances on CI (Python 3.11 & 3.12):
 
@@ -73,6 +76,11 @@ Every proof uses fixed deterministic seeds and asserts exact algebraic or empiri
 | **E.14** | N. N. Chentsov (1972, Moscow) | Fisher–Rao metric uniqueness & Markov contraction (information geometry / natural gradient) | Sufficient invariance `1.776e-15` (100 Dirichlet trials); coarse contraction max ratio `0.3925` |
 | **E.15** | A. P. Ershov (1957/58, Moscow) | Open-addressing linear-probing hashing (credited by Knuth, TAOCP Vol. 3) | `11,468` keys (`α=0.70`), `0` errors; empirical probes `2.198` vs. Knuth theory `2.166` |
 | **E.16** | R. L. Stratonovich (1960, Moscow MSU, SIAM *TPA*) | Finite-state conditional Markov (HMM) posterior filter (pre-Baum–Welch 1966) | Exact brute-force match across `19,683` state paths (`1.887e-15`) |
+| **E.17** | R. Z. Khasminskii (1965, Moscow, *Probl. Peredachi Inf.* 1(3):113–117) | Gradient + stochastic diffusion noise global optimization (18 yrs pre-Simulated Annealing 1983, 21 yrs pre-Geman–Hwang 1986) | Deceptive 2D double-well: GD `0/30 (0.0%)` vs. Khasminskii `29/30 (96.7%)` escapes; mean `f(z)` `+1.3267` vs. `-1.2529` (`gap=2.5796`, `repro_diff=0.0`) |
+| **E.18** | Yu. I. Neimark & R. G. Strongin (1966, rec. Apr 1965, Gorky, *Avtomat. i Telemekh.*) | Maximum-expected-information-gain Bayesian extremum search (43 yrs pre-Entropy Search 2009–12) | 20 multimodal GP funcs (budget 14): regret `0.0021` vs. Random `0.2220` (`104.9×`) & Grid `0.1146` (`54.1×`); wins `20/20` Random, `19/20` Grid |
+| **E.19** | B. M. Fitingof (1966) & R. E. Krichevsky (1968, rec. Jun 1967, Novosibirsk, *Probl. Peredachi Inf.*) | Universal coding & exact Bayesian redundancy law $\frac{k-1}{2n}\log_2 n + O(1/n)$ (10–12 yrs pre-Rissanen MDL 1978) | Sequential vs. closed-form KT `6.629e-14`; exact slopes `0.507 / 1.489 / 3.506` vs. `0.5 / 1.5 / 3.5` ($k=2,4,8$); $n=8000$ excess `6.09 / 16.58 / 35.10` vs. theory `6.09 / 16.61 / 35.07` bits |
+| **E.20** | B. S. Darkhovsky (1976, rec. Jul 1974, Moscow, *TVP* 21(1):180–184, `10.1137/1121019`) | Nonparametric retrospective change-point ("disorder") rank U-statistic (3 yrs pre-Pettitt 1979) | Exact match vs. Pettitt (`0.000e+00`); 50 Cauchy-shifted series: Darkhovsky MAE `3.64` (`46/50` within `±10`) vs. CUSUM MAE `35.14` (`13/50`) |
+| **E.21** | B. S. Kashin (1977, Moscow Steklov, *Izv. AN SSSR* 41(2):334–351, `10.1070/im1977v011n02abeh001719`) | Random subspace $\ell_1/\ell_2$ section theorem & sparse recovery (compressed sensing ancestor) | 30 Haar subspaces ($N=64, m=32$): mean distortion `2.343` (`[2.253, 2.520]`) vs. coord `8.0`; IRLS sparse recovery ($s=6$, 10/10) `max_abs_err=5.612e-12` |
 
 ---
 
