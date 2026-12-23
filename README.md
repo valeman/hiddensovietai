@@ -137,6 +137,14 @@ Think a pillar score is wrong or we missed an earlier precursor? Open an issue u
 }
 ```
 
+## Companion Portals & Open-Source Projects
+
+- **[HiddenSovietAI.com](https://hiddensovietai.com/)** — Interactive 11-chapter archival edition, live AI labs & declassified CIA dossiers
+- **[HiddenRussianMath.com](https://hiddenrussianmath.com/)** — 1136–1995 Russian & Soviet mathematics priority audits and 6 live labs
+- **[RussianMathBooks.com](https://russianmathbooks.com/)** — Faithful English editions of Kiselev, Popova, Fikhtengol'ts, Gantmacher, Markov & Rachinsky
+- **[ConformalPrediction.com](https://conformalprediction.com/)** & **[ConformalBenchmark.org](https://conformalbenchmark.org/)** — Finite-sample uncertainty quantification & live forecasting leaderboards
+- **[Valeriy.ai](https://valeriy.ai/)** — Author hub, research papers & bibliography
+
 ## License
 
 Code is released under the [MIT License](LICENSE) (`Copyright (c) 2026 Valery Manokhin`). Structured audit datasets (`audits.json`, `data/*`) are released under CC BY 4.0.
